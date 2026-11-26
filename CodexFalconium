@@ -1,0 +1,1099 @@
+{
+  "_meta": {
+    "sources": [
+      {
+        "json": "AliFosche",
+        "abbreviation": "TAF",
+        "full": "Tecniche Segrete delle Ali Fosche",
+        "authors": ["La Gilda delle Ali Fosche"],
+        "convertedBy": ["Simboli"],
+        "version": "1.1.0",
+        "url": "https://github.com/Simboli-S/TecnicheSegreteAliFosche",
+        "targetSchema": "1.9.0",
+        "color": "CF9FFF"
+      }
+    ],
+    "dateAdded": 1749942000,
+    "dateLastModified": 1795719600
+  },
+  "feat": [
+    {
+      "name": "Crafter (TAF)", "source": "AliFosche", "page": 4, "category": "O",
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Tool Proficiency.} You gain proficiency with three different Artisan's Tools of your choice from the Fast Crafting table.",
+          "{@b Discount.} Whenever you craft a common or uncommon magic item, you receive a 25 percent discount on the crafting's cost.",
+          "{@b Fast Crafting.} When you finish a Long rest, you can craft one piece of gear from the Fast Crafting table, provided you have proficiency with the Artisan's Tools associated with it. The item lasts until you finish another Long rest, at which point it falls apart."
+        ]}
+      ]
+    },
+    {
+      "name": "Harper Agent (TAF)", "source": "AliFosche", "page": 4, "category": "O",
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Distracting Melody.} When you take the {@action Help|xphb} action to assist an ally's attack roll, the enemy you're distracting can be within 30 feet of you, rather than within 5 feet of you, provided the enemy can see or hear you.",
+          "{@b Reactive Teamwork.} Once during your turn, immediately after you hit a creature with an attack roll, you can take the {@action Help|xphb} action as part of the attack.",
+          "{@b Thieves' Cant.} You know {@language Thieves' Cant|xphb}."
+        ]}
+      ]
+    },
+    {
+      "name": "Savage Attacker (TAF)", "source": "AliFosche", "page": 4, "category": "O",
+      "entries": [
+        "You're trained to deal particularly damaging strikes. Once every turn, when you deal damage with a weapon or unarmed strike, you can deal {@damage 1d4} extra damage. This damage increases when you reach level 5 to {@damage 1d6}, level 11 to {@damage 1d8} and level 17 to {@damage 1d10}."
+      ]
+    },
+    {
+      "name": "Adept of Black Magic (TAF)", "source": "AliFosche", "page": 4, "category": "G",
+      "prerequisite": [{"spellcastingFeature": true}],
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom or Charisma by 1, to a maximum of 20.",
+          "{@b Ambitious Magic.} You learn a level 1 spell of your choice from the Enchantment or Necromancy school. You can cast this spell without expending a spell slot, and you must finish a Long rest before you can cast it in this way again. Your spellcasting ability is the one increased by this feat.",
+          "{@b Life Channel.} When you cast a spell that deals damage and a creature fails its saving throw against it, you can expend and roll a number of Hit Dice up to the spell's level and increase one damage roll of the spell by the total rolled."
+        ]}
+      ]
+    },
+    {
+      "name": "Adept of Red Magic (TAF)", "source": "AliFosche", "page": 4, "category": "G",
+      "prerequisite": [{"spellcastingFeature": true}],
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom or Charisma by 1, to a maximum of 20.",
+          "{@b Insightful Magic.} You learn a level 1 spell of your choice from the Illusion or Transmutation school. You can cast this spell without expending a spell slot, and you must finish a Long rest before you can cast it in this way again. Your spellcasting ability is the one increased by this feat.",
+          "{@b Balance Fate.} When you roll a 9 or lower on an attack roll or ability check, you can treat the roll as a 10 instead. Once you use this feature, you can't use it again until you finish a Long rest unless you expend a level 1+ spell slot to restore the use of it."
+        ]}
+      ]
+    },
+    {
+      "name": "Adept of White Magic (TAF)", "source": "AliFosche", "page": 5, "category": "G",
+      "prerequisite": [{"spellcastingFeature": true}],
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom or Charisma by 1, to a maximum of 20.",
+          "{@b Protective Magic.} You learn a level 1 spell of your choice from the abjuration or divination school. You can cast this spell without expending a spell slot, and you must finish a long rest before you can cast it in this way again. The spell's spellcasting ability is the one you increased with this feat.",
+          "{@b Protective Ward.} When a creature you can see within 30 feet of you takes damage, you can take a Reaction to expend a spell slot and magically protect it. Roll a number of d6s equal to the spell slot's level and reduce the damage by the total rolled plus your Proficiency Bonus."
+        ]}
+      ]
+    },
+    {
+      "name": "Agent of Order (TAF)", "source": "AliFosche", "page": 5, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex", "con", "int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase one ability score of your choice by 1, to a maximum of 20.",
+          "{@b Stasis Strike.} Once every turn, when you deal damage with an attack, you can deal {@damage 1d6} extra Force damage. The target must make a Wisdom saving throw (DC equals 8 plus your modifier of the ability score increased by this feat and your Proficiency Bonus). On a failed save, the target is {@condition restrained|xphb} until the end of its next turn. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Baleful Scion (TAF)", "source": "AliFosche", "page": 5, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex", "con", "int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase one ability score of your choice by 1, to a maximum of 20.",
+          "{@b Drink of Avarice.} Once every turn, when you deal damage with an attack, you can deal {@damage 1d6} extra Necrotic damage. You regain a number of hit points equal to {@dice 1d6} plus your Proficiency Bonus. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Bomber (TAF)", "source": "AliFosche", "page": 5, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength or Dexterity by 1, to a maximum of 20.",
+          "{@b Bomb Maker.} When you finish a Long rest, you create a number of Acid, Alchemist's Fire or Holy Water equal to your Proficiency Bonus. These items last until you finish another Long Rest, at which point they fall apart.",
+          "{@b Empowered Reagents.} You can add the modifier of the ability score increased by this feat to the damage you deal throwing a vial or flask.",
+          "{@b Far Lobber.} When you throw a vial or flask, you can target an object or creature you can see within 40 feet of yourself."
+        ]}
+      ]
+    },
+    {
+      "name": "Cartomancer (TAF)", "source": "AliFosche", "page": 6, "category": "G",
+      "prerequisite": [{"spellcastingFeature": true}],
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You have learned the magical secrets of cards. You gain the following benefit.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom or Charisma by 1, to a maximum of 20.",
+          "{@b Card Tricks.} You learn {@spell Prestidigitation|xphb} and can conceal the verbal and somatic components of the spell as ordinary conversation or card handling.",
+          "{@b Hidden Ace.} At the end of a Long rest, choose a spell from the spell list of your class and imbue it in a card. The chosen spell must have a casting time of Action, and must be a spell you can cast with the level you have in that class. While the card is imbued, you can use a Bonus Action to cast the spell without verbal or somatic components. The card loses its magic after 8 hours or after you cast the spell."
+        ]}
+      ]
+    },
+    {
+      "name": "Chromatic Dragon's Gift (TAF)", "source": "AliFosche", "page": 6, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength or Dexterity by 1, to a maximum of 20.",
+          "{@b Chromatic Infusion.} As a Bonus Action, you can infuse a weapon or unarmed strike with one of the following damage types: Acid, Cold, Fire, Lightning or Poison. For 1 minute, the weapon or unarmed strike deals an extra {@damage 1d4} damage of the chosen type. Once you use this trait, you can't use it again until you finish a Long rest.",
+          "{@b Reactive Resistance.} When you take Acid, Cold, Fire, Lightning or Poison damage, you can take a Reaction to give you resistance to that instance of damage. You can use this reaction a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Ember of the Fire Giant (TAF)", "source": "AliFosche", "page": 6, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength or Dexterity by 1, to a maximum of 20.",
+          "{@b Born of Flame.} You gain resistance to Fire damage.",
+          "{@b Searing Ignition.} Once every turn, you can replace an attack to force each creature of your choice within a 15-foot emanation to make a Dexterity saving throw (DC equals 8 plus your modifier of the ability score increased by this feat and your Proficiency Bonus). On a failed save, it takes {@damage 2d10} Fire damage and is {@condition blinded|xphb} until the end of its next turn. On a successful save, it only takes half as much damage. You can use this feature a number of times equal to your Proficiency Bonus and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Fury of the Frost Giant (TAF)", "source": "AliFosche", "page": 6, "category": "G",
+      "ability": [{"choose": {"from": ["str", "con", "wis"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength, Constitution or Wisdom by 1, to a maximum of 20.",
+          "{@b Born of Ice.} You gain resistance to Cold damage.",
+          "{@b Frigid Retribution.} When you take damage from a creature you can see within 30 feet, you can take a Reaction and force it to make a Constitution saving throw (DC equals 8 plus your modifier of the ability score increased by this feat and your Proficiency Bonus). On a failed save, it takes {@damage 2d8} Cold damage, and its speed is 0 until the end of its next turn. You can use this feature a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Guile of the Cloud Giant (TAF)", "source": "AliFosche", "page": 7, "category": "G",
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom or Charisma by 1, to a maximum of 20.",
+          "{@b Cloudy Escape.} When you take damage, you can take a Reaction to give yourself resistance to that instance damage and teleport 30 feet in an unoccupied space you can see. You can use this feature a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Gunner (TAF)", "source": "AliFosche", "page": 7, "category": "G",
+      "ability": [{"choose": {"from": ["dex", "int"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Dexterity or Intelligence score by 1, to a maximum of 20.",
+          "{@b Deadly Shot.} Once every turn, when you hit with a Pistol or Musket, you can deal extra damage equal to your Proficiency Bonus.",
+          "{@b Gun Expertise.} You gain proficiency in Pistols and Muskets, you ignore their Loading property and can load a piece of ammunition even if you lack a free hand.",
+          "{@b Keen Eye.} Being within 5 feet of a hostile creature doesn't impose disadvantage on your attack rolls with Muskets and Pistols."
+        ]}
+      ]
+    },
+    {
+      "name": "Keenness of the Stone Giant (TAF)", "source": "AliFosche", "page": 7, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength or Dexterity by 1, to a maximum of 20.",
+          "{@b Cavernous Sight.} You gain Darkvision with a range of 60 feet. If you already have Darkvision, its range increases by 60 feet.",
+          "{@b Stone Throw.} As a Bonus Action, make a ranged attack (60/90) using the ability score you increased with this feat for attack and damage rolls. On a hit, it deals Force damage equal to {@damage 1d10}, and the target must succeed on a Strength saving throw (DC equals 8 plus your modifier of the ability score increased by this feat and your Proficiency Bonus) or be knocked {@condition prone|xphb}. You can use this Bonus Action a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Metallic Dragon's Gift (TAF)", "source": "AliFosche", "page": 7, "category": "G",
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom, or Charisma by 1, to a maximum of 20.",
+          "{@b Metallic Healing.} As a Bonus Action, roll a number of d6s equal to your proficiency bonus. A creature you touch regains a number of hit points equal to the total rolled. Once you use this trait, you can't use it again until you finish a Long rest.",
+          "{@b Protective Wings.} When a creature you can see within 10 feet of you is hit by an attack, you can use your reaction to protect it with spectral wings. You grant a bonus to its AC equal to your Proficiency Bonus against that attack roll. You can use this feature a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Knight of the Crown (TAF)", "source": "AliFosche", "page": 8, "category": "G",
+      "prerequisite": [{"ability": [{"str": 13}, {"dex": 13}]}],
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom, or Charisma by 1, to a maximum of 20.",
+          "{@b Commanding Rally.} As a Bonus Action, you can command an ally within 30 feet of you. The target can use a reaction to make a weapon attack and if the attack hits, it deals {@damage 1d10} extra damage. You can use this feature a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Knight of the Sword (TAF)", "source": "AliFosche", "page": 8, "category": "G",
+      "prerequisite": [{"ability": [{"str": 13}, {"dex": 13}]}],
+      "ability": [{"choose": {"from": ["str", "dex"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength or Dexterity by 1, to a maximum of 20.",
+          "{@b Frightful Strike.} When you hit with an attack, you can deal {@damage 1d6} extra Psychic damage and force the target to make a Wisdom saving throw (DC equals 8 plus your modifier of the ability score increased by this feat and your Proficiency Bonus). On a failed save, it is {@condition frightened|xphb} until the end of its next turn. On a success, it has disadvantage on its next attack roll. You can use this feature a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Poisoner (TAF)", "source": "AliFosche", "page": 8, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength or Dexterity by 1, to a maximum of 20.",
+          "{@b Potent Poison.} You gain proficiency with the {@item Poisoner's Kit|xphb}. Also, poisons used by you ignore resistance to Poison damage and their DC equals 8 plus your modifier of the ability score increased by this feat and your Proficiency Bonus.",
+          "{@b Brew Poisons.} When you finish a Long rest, you create a number of poison vials equal to your Proficiency Bonus. Once applied, the poison lasts for 10 minutes or until you deal damage with the poisoned item. When you deal damage with the poisoned item, you deal {@damage 2d8} Poison damage and the target of the attack must succeed on a Constitution saving throw or become {@condition poisoned|xphb} until the end of its next turn. The vials last until you finish another Long rest, at which point it falls apart."
+        ]}
+      ]
+    },
+    {
+      "name": "Righteous Heritor (TAF)", "source": "AliFosche", "page": 8, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex", "con", "int", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase one ability score of your choice by 1, to a maximum of 20.",
+          "{@b Soothe Pain.} When a creature within 30 feet of you takes damage, you can use a reaction to reduce the damage by {@dice 1d10} + your Proficiency Bonus. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long Rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Soul of the Storm Giant (TAF)", "source": "AliFosche", "page": 8, "category": "G",
+      "ability": [{"choose": {"from": ["str", "wis", "cha"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength, Wisdom or Charisma by 1, to a maximum of 20.",
+          "{@b Born in the Storm.} You gain resistance to Lightning damage.",
+          "{@b Maelstrom Strike.} Once every turn, when you hit a creature with an attack, you can summon storm winds around it. The target must succeed in a Dexterity saving throw (DC equals 8 plus your modifier of the ability score increased by this feat and your Proficiency Bonus) or have disadvantage on attack rolls and have its speed halved until the end of its next turn. You can use this benefit a number of times equal to your Proficiency Bonus, and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Street Justice (TAF)", "source": "AliFosche", "page": 9, "category": "G",
+      "ability": [{"choose": {"from": ["str", "dex"], "amount": 1}}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Strength or Dexterity by 1, to a maximum of 20.",
+          "{@b Headlock.} Your allies have advantage on attack rolls against creatures {@condition grappled|xphb} by you.",
+          "{@b Quick Lock.} When you take the Attack Action, you can replace one of your attacks with a use of Chain, Manacles or Rope.",
+          "{@b Sturdy Knot.} When you use Chain, Manacles or Rope on a creature, add your Proficiency Bonus to the DC to escape or burst out."
+        ]}
+      ]
+    },
+    {
+      "name": "Boon of Immortality (TAF)", "source": "AliFosche", "page": 9, "category": "EB",
+      "ability": [{"choose": {"from": ["str", "dex", "con", "int", "wis", "cha"], "amount": 1}, "max": 30}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase one ability score of your choice by 1, to a maximum of 30.",
+          "{@b Everlasting.} You stop aging, are immune to any effect that would age you and you can't die from old age. Moreover you don't need to eat, drink, or breathe to survive.",
+          "{@b Unbreakable.} When you suffer damage, you can take Reaction to gain resistance to that damage type until the start of your next turn.",
+          "{@b Undying.} You have advantage on Death Saving Throws."
+        ]}
+      ]
+    },
+    {
+      "name": "Boon of Spell Invention (TAF)", "source": "AliFosche", "page": 9, "category": "EB",
+      "ability": [{"choose": {"from": ["int", "wis", "cha"], "amount": 1}, "max": 30}],
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Ability Score Increase.} Increase your Intelligence, Wisdom or Charisma by 1, to a maximum of 30.",
+          "{@b Create Spell.} You can mimic the archmages of old by inventing a spell never seen before. To create the spell, you must study for 10 days and expend 100 gp for each level of the new spell in order to buy magical components needed for the creation.",
+          "{@b Signature Spell.} Once your new spell is created, you always have it prepared and it doesn't count against the number of your prepared spells."
+        ]}
+      ]
+    }
+  ],
+  "race": [
+    {
+      "name": "Warforged (TAF)", "source": "AliFosche", "page": 10, "edition": "one",
+      "size": ["M", "S"],
+      "speed": 30,
+      "creatureTypes": ["humanoid"],
+      "resist": ["poison"],
+      "entries": [
+        "The first warforged were creations of wood and stone, golems animated by mighty druidic rituals. After centuries these secret rituals were found by spellcasters far removed from the first druids who animated golems gifted with free will. Now these rituals are practiced in two places: Lantan and Thay. Lantan's warforged are created by the church of Gond through its unique magic, like many Lantan inventions they are strange and frightening to the rest of Faerun. The warforged of Thay appear to be simpler beings, often aimed only at battle or assassination. Some Thayan Zulkir have studied ancient rituals that combine necromancy and transmutation to provide superior intelligence to their grotesque magical constructs.",
+        "The shape of all warforged is human-like, but optimized to perform a specific task: fighting, traveling or protecting. The materials and appearance of a warforged depend on the technique used by its creator. Druidic warforged are human-like wooden golems, sometimes covered with stone plates. Those of Lantan are constructs covered in metal above a wooden body. Finally, Thay warforged can be made with organic components, built from a human skeleton or to appear more human in order to spy and assassinate.",
+        {"type": "entries", "name": "Constructed Resilience", "entries": [
+          "You have resistance to Poison damage. You also have Advantage on saving throws you make to avoid or end the {@condition poisoned|xphb} condition."
+        ]},
+        {"type": "entries", "name": "Sentry's Rest", "entries": [
+          "You don't need to sleep, and magic can't put you to sleep. You can finish a Long Rest in 6 hours that you must spend inactive, but not unconscious."
+        ]},
+        {"type": "entries", "name": "Specialized Lineage", "entries": [
+          "You've been designed for a particular work. Choose a design from the Specialized Design table. You gain the level 1 benefit of that design. When you reach character levels 3, you gain an additional benefit that you can use a number of times equal to your Proficiency Bonus and regain all expended uses when you finish a Long rest.",
+          {
+            "type": "table",
+            "caption": "Specialized Design",
+            "colLabels": ["Design", "Level 1", "Level 3"],
+            "colStyles": ["col-2", "col-5", "col-5"],
+            "rows": [
+              ["Power", "You have advantage on Strength ({@skill Athletics|xphb}) checks.", "When you hit with a weapon attack, you can deal {@damage 1d8} extra force damage to the target of the attack."],
+              ["Resilience", "While wearing armor, you gain a +1 on AC.", "At the start of your turn, you can give yourself temporary hit points equal to your proficiency bonus."],
+              ["Speed", "Your movement speed is increased by 10 feet.", "You can take the {@action Disengage|xphb} action as a Bonus Action."]
+            ]
+          }
+        ]}
+      ]
+    }
+  ],
+  "class": [
+    {
+      "name": "Artificer (TAF)", "source": "AliFosche", "page": 11, "edition": "one",
+      "primaryAbility": [{"int": true}],
+      "hd": {"number": 1, "faces": 8},
+      "proficiency": ["con", "int"],
+      "spellcastingAbility": "int",
+      "casterProgression": "artificer",
+      "cantripProgression": [2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 4, 4, 4, 4, 4],
+      "preparedSpellsProgression": [2, 3, 4, 5, 6, 6, 7, 7, 9, 9, 10, 10, 11, 11, 12, 12, 14, 14, 15, 15],
+      "optionalfeatureProgression": [
+        {"name": "Infusions", "featureType": ["AI"], "progression": [0, 3, 4, 5, 5, 6, 7, 8, 8, 9, 10, 11, 11, 12, 13, 14, 14, 15, 16, 16]}
+      ],
+      "classSpells": [
+        {"className": "Artificer", "classSource": "EFA"},
+        "detect poison and disease|xphb",
+        "wardaway|frhof",
+        "arcane vigor|xphb",
+        "locate object|xphb",
+        "aura of vitality|xphb",
+        "stinking cloud|xphb",
+        "arcane eye|xphb",
+        "greater invisibility|xphb",
+        "circle of power|xphb",
+        "mass cure wounds|xphb"
+      ],
+      "startingProficiencies": {
+        "armor": ["light", "medium", "shield"],
+        "weapons": ["simple", "martial weapons that have the Loading property"],
+        "tools": ["thieves' tools", "tinker's tools", "one type of tools of your choice"],
+        "skills": [
+          {"choose": {"from": ["arcana", "history", "investigation", "medicine", "nature", "perception", "sleight of hand"], "count": 2}}
+        ]
+      },
+      "startingEquipment": {
+        "additionalFromBackground": true,
+        "default": [
+          "{@i Choose A or B:} (A) Scale Mail, light crossbow and 20 bolts, a set of each Tool in which you're proficient, Dungeoneer's Pack and 20 GP; or (B) 150 GP"
+        ]
+      },
+      "multiclassing": {
+        "requirements": {"int": 13},
+        "proficienciesGained": {
+          "armor": ["light", "medium", "shield"],
+          "tools": ["tinker's tools"]
+        }
+      },
+      "classTableGroups": [
+        {
+          "colLabels": ["Infusions Known", "Infused Items", "Cantrips Known", "Prepared Spells"],
+          "rows": [
+            ["\u2014", "\u2014", 2, 2],
+            [3, 2, 2, 3],
+            [4, 2, 2, 4],
+            [5, 2, 2, 5],
+            [5, 2, 2, 6],
+            [6, 3, 2, 6],
+            [7, 3, 2, 7],
+            [8, 4, 3, 7],
+            [8, 4, 3, 9],
+            [9, 4, 3, 9],
+            [10, 5, 3, 10],
+            [11, 5, 3, 10],
+            [11, 5, 3, 11],
+            [12, 6, 4, 11],
+            [13, 6, 4, 12],
+            [14, 7, 4, 12],
+            [14, 7, 4, 14],
+            [15, 7, 4, 14],
+            [16, 8, 4, 15],
+            [16, 8, 4, 15]
+          ]
+        },
+        {
+          "title": "Spell Slots per Spell Level",
+          "colLabels": ["1st", "2nd", "3rd", "4th", "5th"],
+          "rowsSpellProgression": [
+            [2, 0, 0, 0, 0],
+            [2, 0, 0, 0, 0],
+            [3, 0, 0, 0, 0],
+            [3, 0, 0, 0, 0],
+            [4, 2, 0, 0, 0],
+            [4, 2, 0, 0, 0],
+            [4, 3, 0, 0, 0],
+            [4, 3, 0, 0, 0],
+            [4, 3, 2, 0, 0],
+            [4, 3, 2, 0, 0],
+            [4, 3, 3, 0, 0],
+            [4, 3, 3, 0, 0],
+            [4, 3, 3, 1, 0],
+            [4, 3, 3, 1, 0],
+            [4, 3, 3, 2, 0],
+            [4, 3, 3, 2, 0],
+            [4, 3, 3, 3, 1],
+            [4, 3, 3, 3, 1],
+            [4, 3, 3, 3, 2],
+            [4, 3, 3, 3, 2]
+          ]
+        }
+      ],
+      "classFeatures": [
+        "Magical Tinkering|Artificer (TAF)|AliFosche|1",
+        "Spellcasting|Artificer (TAF)|AliFosche|1",
+        "Artificer Infusions|Artificer (TAF)|AliFosche|2",
+        "Artificer Restoration|Artificer (TAF)|AliFosche|2",
+        {"classFeature": "Artificer Subclass|Artificer (TAF)|AliFosche|3", "gainSubclassFeature": true},
+        "Ability Score Improvement|Artificer (TAF)|AliFosche|4",
+        {"classFeature": "Subclass Feature|Artificer (TAF)|AliFosche|5", "gainSubclassFeature": true},
+        "Tool Expertise|Artificer (TAF)|AliFosche|6",
+        "Flash of Genius|Artificer (TAF)|AliFosche|7",
+        "Ability Score Improvement|Artificer (TAF)|AliFosche|8",
+        {"classFeature": "Subclass Feature|Artificer (TAF)|AliFosche|9", "gainSubclassFeature": true},
+        "Magic Item Adept|Artificer (TAF)|AliFosche|10",
+        "Spell-storing Item|Artificer (TAF)|AliFosche|11",
+        "Ability Score Improvement|Artificer (TAF)|AliFosche|12",
+        "Magic Item Savant|Artificer (TAF)|AliFosche|14",
+        {"classFeature": "Subclass Feature|Artificer (TAF)|AliFosche|15", "gainSubclassFeature": true},
+        "Ability Score Improvement|Artificer (TAF)|AliFosche|16",
+        "Magic Item Master|Artificer (TAF)|AliFosche|18",
+        "Epic Boon|Artificer (TAF)|AliFosche|19",
+        "Soul of the Artifice|Artificer (TAF)|AliFosche|20"
+      ]
+    }
+  ],
+  "classFeature": [
+    {
+      "name": "Magical Tinkering", "source": "AliFosche", "page": 12, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 1,
+      "entries": [
+        "You know how to repair or modify mundane items. You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Fixing.} You learn the {@spell Mending|xphb} cantrip.",
+          "{@b Modifying.} You learn the {@spell Prestidigitation|xphb} cantrip. Also, you can use an action to infuse a nonmagical object with one of the effects of Prestidigitation. Each time a certain circumstance occurs, the object casts Prestidigitation with the chosen effect. You describe that circumstance when you use this feature. The object remains infused for up to 8 hours."
+        ]}
+      ]
+    },
+    {
+      "name": "Spellcasting", "source": "AliFosche", "page": 12, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 1,
+      "entries": [
+        "You have learned to cast spells through your tools expertise. See chapter 7 for the rules on spellcasting. The information below details how you use those rules with Artificer spells, which appear in the Artificer spell list later in the class description.",
+        "{@b Cantrips.} You know two cantrips of your choice from the Artificer spell list. Whenever you gain an Artificer level, you can replace one of your cantrips with another cantrip of your choice from the Artificer spell list. When you reach Artificer levels 8 and 14, you learn another cantrip of your choice from the Artificer spell list, as shown in the cantrips column in the Artificer Features table.",
+        "{@b Spell Slots.} The Artificer Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long rest.",
+        "{@b Prepared Spells of Level 1+.} You prepare the list of level 1+ spells that are available for you to cast with this feature. To start, choose two level 1 Artificer spells. The number of spells on your list increases as you gain Artificer levels, as shown in the Prepared Spells column of the Artificer Features table. Whenever that number increases, choose additional Artificer spells until the number of spells on your list matches the number in the Artificer Features table. The chosen spells must be of a level for which you have spell slots. For example, if you're a level 5 Artificer, your list of prepared spells can include six Artificer spells of level 1 or 2 in any combination. If another Artificer feature gives you spells that you always have prepared, those spells don't count against the number of spells you can prepare with this feature, but those spells otherwise count as Artificer spells for you.",
+        "{@b Changing your Prepared Spells.} Whenever you finish a Long rest, you can change one your list of prepared spells, replacing any of the spells there with other Artificer spells for which you have spell slots.",
+        "{@b Spellcasting Ability.} Intelligence is your spellcasting ability for your Artificer spells.",
+        "{@b Spellcasting Focus.} You can use a set of Artisan's Tools or one of your Artificer Infusions as a Spellcasting Focus for your Artificer spells.",
+        {
+          "type": "table",
+          "caption": "Artificer Spell List (added spells)",
+          "colLabels": ["Spell Level", "Spells"],
+          "colStyles": ["col-2 text-center", "col-10"],
+          "rows": [
+            ["1", "{@spell Detect Poison and Disease|xphb}, {@spell Wardaway|FRHoF}"],
+            ["2", "{@spell Arcane Vigor|xphb}, {@spell Locate Object|xphb}"],
+            ["3", "{@spell Aura of Vitality|xphb}, {@spell Stinking Cloud|xphb}"],
+            ["4", "{@spell Arcane Eye|xphb}, {@spell Greater Invisibility|xphb}"],
+            ["5", "{@spell Circle of Power|xphb}, {@spell Mass Cure Wounds|xphb}"]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Artificer Infusions", "source": "AliFosche", "page": 13, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 2,
+      "entries": [
+        "You've learnt to infuse magic in mundane items, thus you gain the following benefits.",
+        "{@b Infusions Known.} When you gain this feature, pick two Artificer Infusions to learn. You learn additional infusions when you reach certain levels in this class, as shown in the Infusions Known column of the Artificer Class table. Whenever you gain a level in this class, you can replace one of the Artificer Infusions you learned with a new one.",
+        "{@b Artificer Infusions.} The description of each Artificer Infusion is detailed at the end of this class description. The Infusion's description details its prerequisites. You can't learn an infusion if you lack its prerequisites and can't learn an infusion more than once.",
+        "{@b Infusing an Item.} When you finish a Long rest, you can touch a nonmagical object and imbue it with one of your Artificer Infusions. When you reach certain levels in this class, you can infuse more items at a time. The number of infusions you can activate is shown in the Infused Items column of the Artificer Features table. If the item requires attunement, you can attune yourself to it the instant you infuse the item. An infusion lasts until you replace it with another, or until you die. If you infuse an object when you've already reached your Infused Items' maximum, the oldest infusion immediately ends."
+      ]
+    },
+    {
+      "name": "Artificer Restoration", "source": "AliFosche", "page": 13, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 2,
+      "entries": [
+        "Working with your tools for 1 minute you restore part of your items' energy. You regain a spell slot which level is up to half the number of your Infused Items (rounded up) and you can replace one of your active infusions with another infusion you know. Once you use this feature you cannot do so again until you finish a Short or Long rest."
+      ]
+    },
+    {
+      "name": "Artificer Subclass", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 3,
+      "entries": [
+        "You gain an Artificer subclass of your choice. Your subclass grants you features at Artificer levels 3, 5, 9 and 15."
+      ]
+    },
+    {
+      "name": "Ability Score Improvement", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 4,
+      "entries": [
+        "You gain the {@feat Ability Score Improvement|xphb} feat or another feat of your choice for which you qualify. You gain this feature again at Artificer levels 8, 12 and 16."
+      ]
+    },
+    {
+      "name": "Subclass Feature", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 5,
+      "entries": ["You gain a feature from your Artificer subclass."]
+    },
+    {
+      "name": "Tool Expertise", "source": "AliFosche", "page": 13, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 6,
+      "entries": ["You can add your Intelligence modifier to each ability check made to use a Tool."]
+    },
+    {
+      "name": "Flash of Genius", "source": "AliFosche", "page": 13, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 7,
+      "entries": [
+        "You can come up with solutions under pressure. When a creature you can see within 30 feet of you makes a D20 Test, you can use your reaction to add your Intelligence modifier (minimum of 1) to it. You can use this feature a number of times equal to your Intelligence modifier (minimum of once), and regain all expended uses when you finish a Long rest."
+      ]
+    },
+    {
+      "name": "Ability Score Improvement", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 8,
+      "entries": ["You gain the {@feat Ability Score Improvement|xphb} feat or another feat of your choice for which you qualify."]
+    },
+    {
+      "name": "Subclass Feature", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 9,
+      "entries": ["You gain a feature from your Artificer subclass."]
+    },
+    {
+      "name": "Magic Item Adept", "source": "AliFosche", "page": 14, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 10,
+      "entries": [
+        "You achieve a profound understanding of magic items. You gain the following benefits.",
+        {"type": "list", "items": [
+          "You can attune to up to four magic items at once.",
+          "When you craft a magic item of common or uncommon rarity, it takes you a quarter of the normal time and it costs you half as much of the usual gold."
+        ]}
+      ]
+    },
+    {
+      "name": "Spell-storing Item", "source": "AliFosche", "page": 14, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 11,
+      "entries": [
+        "You can now store a spell in an object. When you finish a Long Rest, you can touch an item and store a spell in it, choose a level 1 or 2 spell from the Artificer spell list that requires 1 action to cast. A creature holding the object can take a magic action to cast the spell, using your spellcasting ability modifier. This object can be used a number of times equal to twice your Intelligence modifier or until you use this feature again to store a spell in another object."
+      ]
+    },
+    {
+      "name": "Ability Score Improvement", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 12,
+      "entries": ["You gain the {@feat Ability Score Improvement|xphb} feat or another feat of your choice for which you qualify."]
+    },
+    {
+      "name": "Magic Item Savant", "source": "AliFosche", "page": 14, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 14,
+      "entries": [
+        "Your skill with magic items deepens. You gain the following benefits.",
+        {"type": "list", "items": [
+          "You can attune to up to five magic items at once.",
+          "You ignore all requirements on attuning to or using a magic item."
+        ]}
+      ]
+    },
+    {
+      "name": "Subclass Feature", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 15,
+      "entries": ["You gain a feature from your Artificer subclass."]
+    },
+    {
+      "name": "Ability Score Improvement", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 16,
+      "entries": ["You gain the {@feat Ability Score Improvement|xphb} feat or another feat of your choice for which you qualify."]
+    },
+    {
+      "name": "Magic Item Master", "source": "AliFosche", "page": 14, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 18,
+      "entries": [
+        "Your bond with magic items has reached its pinnacle. You gain the following benefits.",
+        {"type": "list", "items": [
+          "You can attune to up to six magic items at once.",
+          "You gain a +1 bonus to all saving throws per magic item you are currently attuned to."
+        ]}
+      ]
+    },
+    {
+      "name": "Epic Boon", "source": "AliFosche", "page": 11, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 19,
+      "entries": ["You gain an Epic Boon feat or another feat of your choice for which you qualify."]
+    },
+    {
+      "name": "Soul of the Artifice", "source": "AliFosche", "page": 14, "className": "Artificer (TAF)", "classSource": "AliFosche", "level": 20,
+      "entries": [
+        "You develop a protective connection to your magic items. If you drop to 0 Hit Points and don't die outright, you can take a Reaction to end one of your Artificer Infusions and instead change your hit points to a number equal to your Artificer level."
+      ]
+    }
+  ],
+  "optionalfeature": [
+    {
+      "name": "Artificer Goggles (TAF)", "source": "AliFosche", "page": 15, "featureType": ["AI"],
+      "prerequisite": [{"item": ["a pair of goggles"]}],
+      "entries": [
+        "These goggles have 4 charges. The wearer can expend 1 charge to cast the {@spell Darkvision|xphb} or {@spell Detect Magic|xphb} spell. The goggles regain {@dice 1d4} expended charges daily at dawn."
+      ]
+    },
+    {
+      "name": "Bane Weapon (TAF)", "source": "AliFosche", "page": 15, "featureType": ["AI"],
+      "prerequisite": [{"level": {"level": 6, "class": {"name": "Artificer (TAF)", "source": "AliFosche"}}, "item": ["a simple or martial weapon (requires attunement)"]}],
+      "entries": [
+        "The weapon has 4 charges. This weapon grants a +1 bonus on attack and damage rolls made with it. When you infuse this item, choose one of these creature types: aberration, dragon, fiend or undead. When the wielder hits a creature of this type with the weapon, they can expend 1 charge to deal {@damage 2d6} extra force damage. The weapon's bonus increases to +2 when you reach Artificer level 10. The weapon regains {@dice 1d4} charges daily at dawn."
+      ]
+    },
+    {
+      "name": "Blasting Focus (TAF)", "source": "AliFosche", "page": 15, "featureType": ["AI"],
+      "prerequisite": [{"other": "Alchemist, Artillerist or Maverick subclass (requires attunement)"}],
+      "entries": [
+        "This focus has 4 charges. Once every turn, when you cast an Artificer spell that deals cold, fire or lightning, you can expend 1 charge to gain one of the following benefits.",
+        {"type": "list", "items": [
+          "One roll of the spell deals extra damage equal to your Artificer level.",
+          "The spell ignores damage resistances."
+        ]},
+        "The focus regains {@dice 1d4} expended charges daily at dawn."
+      ]
+    },
+    {
+      "name": "Bracer of Magical Strength (TAF)", "source": "AliFosche", "page": 15, "featureType": ["AI"],
+      "prerequisite": [{"item": ["a bracelet or similar garment (requires attunement)"]}],
+      "entries": [
+        "This bracer has 6 charges that can be expended in the following ways:",
+        {"type": "list", "items": [
+          "When the wearer makes a Strength check or a Strength saving throw, it can expend 1 charge to add a bonus to the roll equal to your Intelligence modifier.",
+          "When the wearer attempts a grapple or shove, it can expend 1 charge to make so the DC is based on its Intelligence instead of its Strength."
+        ]},
+        "The armor regains {@dice 1d6} expended charges daily at dawn."
+      ]
+    },
+    {
+      "name": "Chameleon Cloak (TAF)", "source": "AliFosche", "page": 15, "featureType": ["AI"],
+      "prerequisite": [{"item": ["a cloak or mantle"]}],
+      "entries": [
+        "This cloak has 6 charges. The wearer can expend 1 charge to cast the {@spell Disguise Self|xphb} spell. From Artificer level 6, they also can expend 1 charge to cast the {@spell Alter Self|xphb} spell.",
+        "The cloak regains {@dice 1d6} expended charges daily at dawn."
+      ]
+    },
+    {
+      "name": "Cloaking Field (TAF)", "source": "AliFosche", "page": 15, "featureType": ["AI"],
+      "prerequisite": [{"level": {"level": 9, "class": {"name": "Artificer (TAF)", "source": "AliFosche"}}, "other": "Armorer (Infiltrator) subclass (requires attunement)"}],
+      "entries": [
+        "A sophisticated device allows you to bolster your Dampening Field in order to camouflage with the environment. At the start of your turn, you can become {@condition invisible|xphb} until the start of your next turn, or until you make an attack or cast a spell. While invisible in this way, your speed is reduced to 10 feet unless it was already lower."
+      ]
+    },
+    {
+      "name": "Fortify Defense (TAF)", "source": "AliFosche", "page": 16, "featureType": ["AI"],
+      "prerequisite": [{"level": {"level": 6, "class": {"name": "Artificer (TAF)", "source": "AliFosche"}}, "item": ["a suit of armor"]}],
+      "entries": [
+        "The armor has 4 charges. A creature gains a +1 bonus to Armor Class while wearing this armor. As a reaction, when the wearer suffers a critical hit, they can expend 1 charge and count that hit as a normal hit instead. Any effects triggered by the critical hit are negated.",
+        "The armor regains {@dice 1d4} expended charges daily at dawn."
+      ]
+    },
+    {
+      "name": "Healing Salve (TAF)", "source": "AliFosche", "page": 16, "featureType": ["AI"],
+      "prerequisite": [{"item": ["a jar of lotion"]}],
+      "entries": [
+        "A creature can apply this magical salve to heal wounds. The healing salve has 4 charges. As a bonus action, a creature holding it can expend one charge and touch a creature, healing it a number of hit points equal to {@dice 1d6} + your Intelligence modifier.",
+        "The salve regains {@dice 1d4} expended charges daily at dawn."
+      ]
+    },
+    {
+      "name": "Hydraulics Diverter (TAF)", "source": "AliFosche", "page": 16, "featureType": ["AI"],
+      "prerequisite": [{"level": {"level": 9, "class": {"name": "Artificer (TAF)", "source": "AliFosche"}}, "other": "Armorer (Guardian) subclass (requires attunement)"}],
+      "entries": [
+        "An intricate system allows you to divert magical power from your defenses to your Thunder Gauntlets. Once per turn, when you hit an enemy with an unarmed strike, you can increase the damage dealt by a number of d8s up to your Proficiency Bonus. Until the start of your next turn, your Armor Class is lowered by the same number."
+      ]
+    },
+    {
+      "name": "Quiver of Energy (TAF)", "source": "AliFosche", "page": 16, "featureType": ["AI"],
+      "prerequisite": [{"item": ["a quiver"]}],
+      "entries": [
+        "When you infuse this item, choose one damage type: cold, fire, or lightning. Once every turn, when the bearer hits a target with an attack using an ammunition from this quiver, the attack deals an extra {@damage 1d8} damage of the chosen type. The extra damage increases to {@damage 1d10} when you reach Artificer level 6 and {@damage 1d12} when you reach Artificer level 10."
+      ]
+    },
+    {
+      "name": "Radiant Weapon (TAF)", "source": "AliFosche", "page": 16, "featureType": ["AI"],
+      "prerequisite": [{"level": {"level": 6, "class": {"name": "Artificer (TAF)", "source": "AliFosche"}}, "item": ["a weapon (requires attunement)"]}],
+      "entries": [
+        "The weapon has 4 charges. You gain a +1 bonus to attack and damage rolls made using the weapon, also on a hit it deals {@damage 1d4} extra radiant damage. As a reaction immediately after being hit by an attack, the wielder can expend 1 charge and the attacker must succeed on a Constitution saving throw against your spell save DC or become {@condition blinded|xphb} until the end of its next turn. These bonuses increase to +2 and {@damage 2d4} extra Radiant damage when you reach Artificer level 10. The weapon regains {@dice 1d4} expended charges daily at dawn."
+      ]
+    }
+  ],
+  "item": [
+    {
+      "name": "Drow Poison (TAF)", "source": "AliFosche", "type": "G", "rarity": "common", "value": 2000, "poison": true, "poisonTypes": ["injury"],
+      "entries": [
+        "{@b Injury.} A creature subjected to this poison must succeed on a DC 12 Constitution save or be {@condition poisoned|xphb} for 1 minute. If the saving throw fails by 5 or more, the creature is also {@condition unconscious|xphb} while poisoned in this way. An unconscious creature loses this condition if it takes damage or if another creature takes an action to shake it."
+      ]
+    },
+    {
+      "name": "Toxic Vial (TAF)", "source": "AliFosche", "type": "G", "rarity": "common", "value": 3000, "poison": true, "poisonTypes": ["inhaled"],
+      "entries": [
+        "{@b Inhaled.} A creature hit by this poison and each creature within 5 feet must succeed on a DC 12 Constitution save. On a failed save it takes {@damage 2d8} poison damage and becomes {@condition poisoned|xphb} for 1 minute, on a successful save it takes only half damage. A poisoned creature must repeat the saving throw at the end of each of its turns ending the effect on a success."
+      ]
+    },
+    {
+      "name": "Truth Serum (TAF)", "source": "AliFosche", "type": "G", "rarity": "common", "value": 3000, "poison": true, "poisonTypes": ["ingested"],
+      "entries": [
+        "{@b Ingested.} A creature hit by this poison must succeed on a DC 12 Constitution saving throw or become {@condition poisoned|xphb} for 1 hour. The poisoned creature can't knowingly speak a lie, as if under the effect of a {@spell zone of truth|xphb} spell."
+      ]
+    },
+    {
+      "name": "Ethereal Agony (TAF)", "source": "AliFosche", "type": "G", "rarity": "uncommon", "value": 10000, "poison": true, "poisonTypes": ["inhaled"],
+      "entries": [
+        "{@b Inhaled.} A creature hit by this poison and each creature within 5 feet of it takes {@damage 2d6} poison damage and is {@condition poisoned|xphb} for 1 minute. At the start of each of its turns, a poisoned creature takes {@damage 1d6} poison damage and must make a Constitution saving throw (DC = 14) ending the effect on a success."
+      ]
+    },
+    {
+      "name": "Grung Touch (TAF)", "source": "AliFosche", "type": "G", "rarity": "uncommon", "value": 15000, "poison": true, "poisonTypes": ["injury"],
+      "entries": [
+        "{@b Injury.} For 1 minute, a creature subjected to this poison must roll {@dice 1d4} at the start of its turn to determine the effect it suffers. At the end of its turn, the target must make a Wisdom save (DC = 14), ending the effect early on a success.",
+        {
+          "type": "table",
+          "colLabels": ["Dice Result", "Poison Effect"],
+          "colStyles": ["col-2 text-center", "col-10"],
+          "rows": [
+            ["1", "The target is {@condition poisoned|xphb} and must scream loud, while it screams it can't cast spells with verbal components."],
+            ["2", "The target is {@condition poisoned|xphb} and can move only by climbing, if it has a flying speed it can't take actions or reactions until it lands."],
+            ["3", "The target is {@condition poisoned|xphb} and must soak itself in liquid, it must use its turn to move into a body of water or do nothing in its turn."],
+            ["4", "The creature is {@condition poisoned|xphb} and must use its action to eat the nearest food."]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Torpor (TAF)", "source": "AliFosche", "type": "G", "rarity": "uncommon", "value": 10000, "poison": true, "poisonTypes": ["ingested"],
+      "entries": [
+        "{@b Ingested.} A creature subjected to this poison must succeed on a Intelligence saving throw (DC = 14) or become {@condition poisoned|xphb} for {@dice 2d4} hours. While poisoned in this way a creature is also {@condition unconscious|xphb}."
+      ]
+    },
+    {
+      "name": "Hallucinating Spore (TAF)", "source": "AliFosche", "type": "G", "rarity": "rare", "value": 30000, "poison": true, "poisonTypes": ["inhaled"],
+      "entries": [
+        "{@b Inhaled.} A creature hit by this poison and each creature within 5 feet of it must make a Wisdom save (DC = 16). On a failed save it takes {@damage 3d10} psychic damage and becomes {@condition blinded|xphb} for 10 minutes, on a successful save it only takes half that damage. A creature blinded in this way must repeat the saving throw at the end of each of its turns, ending the effect on a success."
+      ]
+    },
+    {
+      "name": "Midnight Tears (TAF)", "source": "AliFosche", "type": "G", "rarity": "rare", "value": 25000, "poison": true, "poisonTypes": ["ingested"],
+      "entries": [
+        "{@b Ingested.} A creature that ingests this poison suffers no effect until the stroke of midnight. If the poison has not been neutralized before then, the creature must succeed on a Constitution save (DC = 16), taking {@damage 10d6} acid damage on a failed save, or half as much damage on a success."
+      ]
+    },
+    {
+      "name": "Wild Magic Poison (TAF)", "source": "AliFosche", "type": "G", "rarity": "rare", "value": 30000, "poison": true, "poisonTypes": ["injury"],
+      "entries": [
+        "{@b Injury.} A creature subjected to this poison suffers one of the effects described in the following table (roll {@dice 1d4} to determine the effect).",
+        {
+          "type": "table",
+          "colLabels": ["Dice Result", "Poison Effect"],
+          "colStyles": ["col-2 text-center", "col-10"],
+          "rows": [
+            ["1", "It must succeed on a Constitution save (DC = 16). It takes {@damage 5d10} lightning damage on a failed save, or half as much on a successful save."],
+            ["2", "It must succeed on a Wisdom save (DC = 16) or use its turn to move within 5 feet of its nearest ally and make an attack against it."],
+            ["3", "It must succeed on a Constitution save (DC = 16). On a failed save it is {@condition stunned|xphb} until the end of its next turn. On a successful save it is {@condition incapacitated|xphb} until the end of its next turn."],
+            ["4", "The target takes {@damage 3d10} lightning damage and must succeed on a Constitution save (DC = 16) or become {@condition restrained|xphb} until the end of its next turn."]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Yugoloth Blood (TAF)", "source": "AliFosche", "type": "G", "rarity": "rare", "value": 30000, "poison": true, "poisonTypes": ["injury"],
+      "entries": [
+        "{@b Injury.} A creature hit by this poison must succeed on a Constitution save (DC = 16). On a failed save, it takes {@damage 5d8} necrotic damage and is {@condition poisoned|xphb} for 1 minute, on a successful save it only takes half that damage. It must repeat the saving throw at the end of each of its turns, ending the effect on itself on a success."
+      ]
+    },
+    {
+      "name": "Avernus' Kiss (TAF)", "source": "AliFosche", "type": "G", "rarity": "very rare", "value": 200000, "poison": true, "poisonTypes": ["injury"],
+      "entries": [
+        "{@b Injury.} A creature subjected to this poison takes {@damage 6d6} fire damage. For 1 minute, at the start of its turn, the creature takes {@damage 6d6} fire damage and must make a Constitution save (DC = 18) ending this effect on a success."
+      ]
+    },
+    {
+      "name": "Black Dragon Breath (TAF)", "source": "AliFosche", "type": "G", "rarity": "very rare", "value": 200000, "poison": true, "poisonTypes": ["inhaled"],
+      "entries": [
+        "{@b Inhaled.} A creature hit by this poison and each creature within 10 feet of it, must succeed on a Constitution save DC 18 taking {@damage 10d8} acid damage on a failed save, or half as much damage on a successful one."
+      ]
+    },
+    {
+      "name": "Lolth Bite (TAF)", "source": "AliFosche", "type": "G", "rarity": "very rare", "value": 200000, "poison": true, "poisonTypes": ["injury"],
+      "entries": [
+        "{@b Injury.} A creature subjected to this poison takes {@damage 8d8} necrotic damage and must make Wisdom save (DC = 18), or become {@condition incapacitated|xphb} and have its speed reduced to 0 for 1 hour. At the end of each of its turns, it can repeat the saving throw ending the effect on a success."
+      ]
+    },
+    {
+      "name": "Blade of Immolation (TAF)", "source": "AliFosche", "type": "M", "rarity": "rare", "bonusWeapon": "+1",
+      "entries": [
+        "{@i Melee weapon (any).} You gain a +1 bonus to attack and damage rolls made with this weapon, and on a hit, it deals an extra {@damage 1d6} fire damage. When you score a critical hit using this weapon, the target also has the {@condition restrained|xphb} condition until the end of its next turn, as fiery bands lash around it.",
+        "{@b Invoking the Rune.} When you hit with this weapon, you can use your reaction to invoke its rune. Doing so increases the extra fire damage dealt to {@damage 2d6}. Once the rune has been invoked, it can't be invoked again until the next dawn."
+      ]
+    },
+    {
+      "name": "Bow of Conflagration (TAF)", "source": "AliFosche", "type": "R", "rarity": "rare", "reqAttune": true, "bonusWeapon": "+1",
+      "entries": [
+        "{@i Ranged weapon (any).} Ammunition fired from this bow blazes brightly. You gain a +1 bonus to attack and damage rolls made using the weapon. When you hit using this weapon, the target and each creature of your choice within 5 feet of it takes {@damage 1d6} force damage."
+      ]
+    },
+    {
+      "name": "Bow of Melodies (TAF)", "source": "AliFosche", "type": "R", "rarity": "very rare",
+      "entries": [
+        "{@i Ranged weapon (any).} This bow has multiple strings and resembles a lyre or small harp. If you're proficient in {@skill Performance|xphb}, you gain a +1 bonus to attack and damage rolls made using the weapon. This bonus increases to +2 if you have expertise in Performance. When you hit using this weapon, the target takes extra thunder damage equal to your Charisma modifier."
+      ]
+    },
+    {
+      "name": "Divine Touched Weapon (TAF)", "source": "AliFosche", "rarity": "varies", "reqAttune": true,
+      "entries": [
+        "{@i Weapon (any).} This weapon has been touched by divine power, blessed by a saint or wielded by a holy hero.",
+        "{@b Slumbering (Uncommon).} Once every turn, when you hit with this weapon, you can choose a creature other than you within 30 feet of you and grant it temporary hit points equal to your proficiency bonus.",
+        "{@b Stirring (Rare).} You gain a +1 on attack and damage rolls made with this weapon. Once every turn, when you hit with this weapon, you can cause one of the following effects.",
+        {"type": "list", "items": [
+          "{@i Holy Strike.} The target of the attack takes {@damage 1d12} extra radiant damage.",
+          "{@i Holy Heal.} You can choose a creature other than you within 30 feet of you and grant it temporary hit points equal to {@dice 1d12} + your proficiency bonus."
+        ]},
+        "{@b Wakened (Very Rare).} It has and improves the Stirring property. The bonus to attack and damage rolls increases to +2. In addition, when you use either of the effects granted by the Stirring property, you can roll {@dice 2d12} instead of {@dice 1d12}."
+      ]
+    },
+    {
+      "name": "Dragon Wrath Weapon (TAF)", "source": "AliFosche", "rarity": "varies", "reqAttune": true,
+      "entries": [
+        "{@i Weapon (any).} This weapon can absorb the energy of a chromatic or metallic dragon's breath weapon.",
+        "{@b Slumbering (Uncommon).} When you score a critical hit with this weapon, each creature of your choice within 5 feet of you takes 5 points of acid, cold, fire, lightning, or poison damage. The damage dealt is the one associated with the dragon's breath weapon.",
+        "{@b Stirring (Rare).} It has the Slumbering property. In addition, you gain a +1 bonus to attack and damage rolls made using the weapon. On a hit, the weapon deals an extra {@damage 1d6} damage of the type chosen for the Slumbering property.",
+        "{@b Wakened (Very Rare).} It has the Slumbering property, and it improves on the Stirring property. The bonus to attack and damage rolls increases to +2, and the extra damage dealt by the weapon increases to {@damage 2d6}. Also, as an action, you can unleash a 30-foot cone of destructive energy from the weapon. Each creature in that area must make a DC 17 Dexterity saving throw, taking {@damage 8d6} damage of the type chosen for the Slumbering property on a failed save, or half as much damage on a successful one. Once this action is used, it can't be used again until the next dawn."
+      ]
+    },
+    {
+      "name": "Fool's Blade (TAF)", "source": "AliFosche", "type": "M", "rarity": "very rare", "reqAttune": true, "bonusWeapon": "+2",
+      "charges": 6, "recharge": "dawn", "rechargeAmount": "{@dice 1d6}",
+      "entries": [
+        "{@i Melee weapon (any).} You gain a +2 bonus to attack and damage rolls made with this magic weapon. The blade has 6 charges and regains {@dice 1d6} expended charges daily at dawn.",
+        "{@b Fool's Feint.} You can feint to target your enemy's weak points. When you hit a creature with this weapon, you can spend 1 charge to deal {@damage 2d12} extra psychic damage.",
+        "{@b Misdirect.} When a creature within 60 feet of you targets you with an attack, you can use a reaction to spend 1 charge and force that creature to make a DC 17 Intelligence saving throw. On a failed save, the attack instead targets another creature of your choice that is within the attacker's reach."
+      ]
+    },
+    {
+      "name": "Gem Infused Weapon (TAF)", "source": "AliFosche", "rarity": "varies", "reqAttune": true,
+      "entries": [
+        "{@i Weapon (any).} This weapon is fashioned from the horn or claw of a gem dragon and can channel its power.",
+        "{@b Slumbering (Uncommon).} The weapon has 4 charges and regains {@dice 1d4} expended charges at dawn. When you hit a creature using this weapon, you can expend 1 charge to regain a number of hit points equal to your proficiency bonus.",
+        "{@b Stirring (Rare).} It has the Slumbering property and it makes you regain {@dice 1d10} extra hit points. In addition, when you hit with an attack roll using this sword, the target takes {@damage 1d10} points of force, necrotic, psychic, radiant or thunder damage. The damage dealt is the one associated with the dragon's breath weapon.",
+        "{@b Wakened (Very Rare).} It has and improves the Stirring property. Both the healing and extra damage of the Stirring property increase to {@dice 2d10}."
+      ]
+    },
+    {
+      "name": "Nyx's Mirror Feather (TAF)", "source": "AliFosche", "type": "M", "weaponCategory": "simple", "rarity": "common",
+      "entries": [
+        "This glowing plume can be wielded like a weapon. While holding a weapon in one hand and this item in the other, unless this weapon is the product of a spell, the feather becomes a perfect replica of the weapon. If the original weapon leaves your persona, the feather returns to its original form. If the weapon has special abilities, such as being able to perform a special action or cast a spell, the Feather doesn't mimic these features."
+      ]
+    },
+    {
+      "name": "Nyx's Sheath of Homecoming (TAF)", "source": "AliFosche", "wondrous": true, "rarity": "common",
+      "entries": [
+        "Nyx used this sheath as a perch to take a little nap, when she left, it became so heartbroken that get abandonment issues. You can sheath a weapon with the thrown property in it. If you throw that weapon, immediately after the attack, it vanishes and reappears in the sheath."
+      ]
+    },
+    {
+      "name": "Primal Force Weapon (TAF)", "source": "AliFosche", "rarity": "varies", "reqAttune": true,
+      "entries": [
+        "{@i Weapon (any).} This weapon channels the power of nature, forged by an archfey or crafted from a divine tree.",
+        "{@b Slumbering (Uncommon).} Once every turn, when you hit a creature with this weapon, you can push or pull it 5 feet from you horizontally.",
+        "{@b Stirring (Rare).} It has the Slumbering property. In addition, you gain a +1 bonus to attack and damage rolls made using the weapon. When you hit with this weapon you can deal {@damage 1d4} Piercing damage to each creature of your choice within 10 feet of the target of the attack.",
+        "{@b Wakened (Very Rare).} It has the Slumbering property and improves the Stirring property. In addition, the bonus to attack and damage rolls increases to +2, and the damage dealt by the Stirring property increases to {@damage 2d4}."
+      ]
+    },
+    {
+      "name": "Starshot Bow (TAF)", "source": "AliFosche", "type": "R", "rarity": "rare", "reqAttune": true,
+      "charges": 4, "recharge": "dawn", "rechargeAmount": "{@dice 1d4}",
+      "entries": [
+        "{@i Ranged weapon (any).} The weapon has 4 charges and regains {@dice 1d4} expended charges daily at dawn. When you hit using this weapon, you can spend 1 charge to activate one of the following features.",
+        "{@b Balance.} A creature of your choice within 60 feet of you can regain hit points equal to {@dice 2d8} plus your proficiency bonus.",
+        "{@b Flames.} Until the end of your next turn, when you hit using this weapon, the attack deals an additional {@damage 2d8} fire damage.",
+        "{@b Rogue.} Until the end of your next turn, you have the {@condition invisible|xphb} condition, and anything you are wearing or carrying is also invisible."
+      ]
+    },
+    {
+      "name": "Wand of the War Mage (TAF)", "source": "AliFosche", "type": "WD", "rarity": "varies", "reqAttune": "by a spellcaster",
+      "entries": [
+        "While holding this wand, you gain a bonus to your spell attack rolls and spell save DC determined by the wand's rarity. In addition, your spell attacks ignore Half Cover.",
+        "{@b Uncommon.} +1 bonus on your spell attack rolls and spell save DC.",
+        "{@b Rare.} +2 bonus on your spell attack rolls and spell save DC.",
+        "{@b Very Rare.} +3 bonus on your spell attack rolls and spell save DC."
+      ]
+    }
+  ],
+  "spell": [
+    {
+      "name": "Animate Dead (TAF)", "source": "AliFosche", "page": 55, "level": 3, "school": "N",
+      "time": [{"number": 1, "unit": "action"}],
+      "range": {"type": "point", "distance": {"type": "feet", "amount": 60}},
+      "components": {"v": true, "s": true},
+      "duration": [{"type": "timed", "duration": {"type": "minute", "amount": 10}, "concentration": true}],
+      "classes": {"fromClassList": [{"name": "Cleric", "source": "XPHB"}, {"name": "Warlock", "source": "XPHB"}, {"name": "Wizard", "source": "XPHB"}]},
+      "entries": [
+        "You animate dead creatures that appear as a Large horde of intangible corpses or spirits in an unoccupied space you can see within range. When you move on your turn, you can also move the horde up to 30 feet to an unoccupied space you can see. Whenever the horde moves within 5 feet of a creature you can see and whenever a creature you can see enters a space within 5 feet of the horde or ends its turn there, you can force that creature to make a Strength saving throw. On a failed save, the creature takes {@damage 4d6} Necrotic damage and is {@condition restrained|xphb} while it remains within 5 feet of the horde. On a successful save, it only takes half that damage. A creature makes this save only once per turn. The horde can restrain only one creature at a time and a restrained creature can repeat its saving throw at the end of each of its turns, ending the effect on a success."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage increases by {@dice 1d6} for each spell slot level above 3."]}
+      ]
+    },
+    {
+      "name": "Calantha's Solar Gravity (TAF)", "source": "AliFosche", "level": 5, "school": "V",
+      "time": [{"number": 1, "unit": "action"}],
+      "range": {"type": "point", "distance": {"type": "feet", "amount": 60}},
+      "components": {"v": true, "s": true, "m": "a small golden bead"},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Cleric", "source": "XPHB"}, {"name": "Druid", "source": "XPHB"}]},
+      "entries": [
+        "At your command gravity briefly intensifies, pulling creatures inward before erupting with a burst of radiant solar force. Each creature in a 20-foot-radius Sphere centered on a point you can see within range must make a Strength saving throw. On a failed save, a creature is pulled 10 feet toward the center of the area and takes {@damage 8d6} radiant damage. A creature pulled by this effect is {@condition blinded|xphb} until the end of its next turn. On a successful save, a creature takes half as much damage only."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage increases by {@dice 1d6} for each spell slot level above 5."]}
+      ]
+    },
+    {
+      "name": "Conjure Barrage (TAF)", "source": "AliFosche", "page": 55, "level": 3, "school": "C",
+      "time": [{"number": 1, "unit": "action"}],
+      "range": {"type": "cone", "distance": {"type": "feet", "amount": 60}},
+      "components": {"v": true, "s": true, "m": "a Melee or Ranged weapon worth at least 1+ CP"},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Ranger", "source": "XPHB"}]},
+      "entries": [
+        "You brandish the weapon used to cast the spell and conjure similar spectral weapons (or ammunition appropriate to the weapon) that launch forward and then disappear. Each creature of your choice that you can see in a 60-foot Cone makes a Dexterity saving throw, taking {@damage 5d10} Force damage on a failed save or half as much damage on a successful one."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage increases by {@dice 1d10} for each spell slot level above 1."]}
+      ]
+    },
+    {
+      "name": "Conjure Volley (TAF)", "source": "AliFosche", "page": 56, "level": 5, "school": "C",
+      "time": [{"number": 1, "unit": "action"}],
+      "range": {"type": "point", "distance": {"type": "feet", "amount": 150}},
+      "components": {"v": true, "s": true, "m": "a Melee or Ranged weapon worth at least 1+ CP"},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Ranger", "source": "XPHB"}]},
+      "entries": [
+        "You brandish the weapon used to cast the spell and choose a point within range. Hundreds of similar spectral weapons (or ammunition appropriate to the weapon) fall in a volley and then disappear. Each creature of your choice that you can see in a 40-foot-radius, 20-foot-high Cylinder centered on that point makes a Dexterity saving throw. A creature takes {@damage 8d10} Force damage on a failed save or half as much damage on a successful one."
+      ]
+    },
+    {
+      "name": "Elmina's Unleash Potential (TAF)", "source": "AliFosche", "page": 56, "level": 6, "school": "T",
+      "time": [{"number": 1, "unit": "action"}],
+      "range": {"type": "point", "distance": {"type": "feet", "amount": 30}},
+      "components": {"v": true, "s": true, "m": {"text": "magical ink worth 600+ GP or the very page in your spellbook, if you have one, where this spell was written that the spell consumes", "cost": 60000, "consume": true}},
+      "duration": [{"type": "timed", "duration": {"type": "minute", "amount": 10}, "concentration": true}],
+      "classes": {"fromClassList": [{"name": "Wizard", "source": "XPHB"}]},
+      "entries": [
+        "You continuously channel your magical power within others to express their inner potential and make them shine enough to be front page material: {@i what a scoop!} When you cast this spell and at the start of your following turns, you can target up to two willing creatures within range and grant each one of the following effects. If an effect shares the name of a spell, those creatures are considered to be under the effect of a spell with the same name.",
+        {"type": "list", "items": [
+          "{@b Protection from Energy.} The creature has Resistance to one damage type of your choice: Acid, Cold, Fire, Lightning or Thunder.",
+          "{@b Far Step.} As a Bonus Action, the target can teleport 60 feet in a space it can see.",
+          "{@b Magnify Senses.} The target has Blindsight out of a range of 30 feet.",
+          "{@b Bless.} When the target makes an attack roll or a saving throw, it adds {@dice 1d4} to it.",
+          "{@b Fount of Moonlight.} The target's melee attacks deal {@damage 2d6} extra Radiant damage.",
+          "{@b Greater Invisibility.} The target has the {@condition invisible|xphb} condition.",
+          "{@b Unfeeling.} The target gains 10 temporary Hit Points, damage can't break their concentration if part of it removes these temporary Hit Points.",
+          "{@b Haste.} The target speed is doubled and it gains an additional action that can be used to take only the Attack (one attack only), Dash, Disengage, Hide, or Utilize action."
+        ]},
+        "The effect lasts until the start of your next turn. After the spell ends, you're incapable of casting any spell by using a spell slot until you finish a short or long rest."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["When cast at a higher level, you can target an additional creature per spell level above 6."]}
+      ]
+    },
+    {
+      "name": "Ensnaring Strike (TAF)", "source": "AliFosche", "page": 57, "level": 1, "school": "C",
+      "time": [{"number": 1, "unit": "bonus", "condition": "which you take immediately after hitting a target with a Melee or Ranged weapon"}],
+      "range": {"type": "point", "distance": {"type": "self"}},
+      "components": {"v": true},
+      "duration": [{"type": "timed", "duration": {"type": "minute", "amount": 1}, "concentration": true}],
+      "classes": {"fromClassList": [{"name": "Ranger", "source": "XPHB"}]},
+      "entries": [
+        "As you hit the target, grasping vines appear on it. The target takes an extra {@damage 1d6} piercing damage and makes a Strength saving throw. On a failed save, the target has the {@condition restrained|xphb} condition until the spell ends. On a successful save, the vines shrivel away, and the spell ends. While Restrained, the target takes {@damage 1d6} Piercing damage at the start of each of its turns. The target or a creature within reach of it can take an action to make a Strength ({@skill Athletics|xphb}) check against your spell save DC ending the spell on a success."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage for both effects of the spell increases by {@dice 1d6} for each spell slot level above 1."]}
+      ]
+    },
+    {
+      "name": "Forge's Codex of Delirium (TAF)", "source": "AliFosche", "page": 57, "level": 8, "school": "I",
+      "time": [{"number": 1, "unit": "action"}],
+      "range": {"type": "point", "distance": {"type": "feet", "amount": 60}},
+      "components": {"v": true, "s": true, "m": {"text": "glass orb 2,000+ GP", "cost": 200000}},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Bard", "source": "XPHB"}, {"name": "Warlock", "source": "XPHB"}, {"name": "Wizard", "source": "XPHB"}]},
+      "entries": [
+        "A creature you can see within range is thrown in an hallucination that seamlessly overtakes its reality and must succeed on an Intelligence saving throw. On a failed save it experiences an entire hallucinatory day in a single day, you have full control over what it experiences, and you can describe the nature of the day that it lives (choosing to make it as wonderful or nightmarish as you please). The illusion it experiences is totally indistinguishable from reality. You know everything that the target experiences in this hallucination, for example, you know if it confesses to any horrible crimes or if it reveals its weaknesses or fears. At the end of the hallucination, the target gains one level of exhaustion and you can deal {@damage 12d8} psychic damage to it. On a successful save, it breaks free from the illusion and you can deal it only half that damage."
+      ]
+    },
+    {
+      "name": "Hail of Thorns (TAF)", "source": "AliFosche", "page": 57, "level": 1, "school": "C",
+      "time": [{"number": 1, "unit": "bonus", "condition": "which you take immediately after hitting a target with a Melee or Ranged weapon"}],
+      "range": {"type": "point", "distance": {"type": "self"}},
+      "components": {"v": true},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Ranger", "source": "XPHB"}]},
+      "entries": [
+        "As you hit the creature, this spell creates a rain of thorns that sprouts from your weapon. The target of the attack and each creature within 10 feet of it make a Dexterity saving throw, taking {@damage 2d6} Piercing damage on a failed save or half as much damage on a successful one."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage increases by {@dice 1d6} for each spell slot level above 1."]}
+      ]
+    },
+    {
+      "name": "Lightning Strike (TAF)", "source": "AliFosche", "page": 58, "level": 3, "school": "T",
+      "time": [{"number": 1, "unit": "bonus", "condition": "which you take immediately after hitting a target with a Melee or Ranged weapon"}],
+      "range": {"type": "point", "distance": {"type": "self"}},
+      "components": {"v": true},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Ranger", "source": "XPHB"}]},
+      "entries": [
+        "As you hit, your weapon blasts in a lightning bolt strike. The target takes an extra {@damage 3d8} Lightning damage from the attack. In addition, each creature of your choice within 10 feet of the target then makes a Dexterity saving throw, taking {@damage 3d8} Lightning damage on a failed save or half as much damage on a successful one."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage for both effects of the spell increases by {@dice 1d8} for each spell slot level above 3."]}
+      ]
+    },
+    {
+      "name": "Randarc's Chains of Pure Hatred (TAF)", "source": "AliFosche", "page": 58, "level": 4, "school": "C",
+      "time": [{"number": 1, "unit": "bonus", "condition": "which you take immediately after hitting a target with a Melee weapon or Unarmed Strike"}],
+      "range": {"type": "point", "distance": {"type": "self"}},
+      "components": {"v": true},
+      "duration": [{"type": "timed", "duration": {"type": "minute", "amount": 1}, "concentration": true}],
+      "classes": {"fromClassList": [{"name": "Artificer (TAF)", "source": "AliFosche"}]},
+      "entries": [
+        "As you hit the target you focus your hatred towards the enemies and their spells, to magically evoke chains that will bind them. The target takes an extra {@damage 3d6} force damage and makes a Strength saving throw. On a failed save, the target has the {@condition restrained|xphb} condition until the spell ends. On a successful save, the chain breaks, and the spell ends.",
+        "Whenever the restrained creature casts a spell, it makes a Constitution saving throw. On a failed save, the spell dissipates with no effect, and the action, Bonus Action, or Reaction used to cast it is wasted. If that spell was cast with a spell slot, the slot isn't expended.",
+        "The target can take an action to make a Strength ({@skill Athletics|xphb}) check against your spell save DC ending the spell on a success."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage increases by {@dice 1d6} for each spell slot level above 4."]}
+      ]
+    },
+    {
+      "name": "Summon Homunculus (TAF)", "source": "AliFosche", "page": 58, "level": 2, "school": "C",
+      "time": [{"number": 10, "unit": "minute"}],
+      "range": {"type": "point", "distance": {"type": "feet", "amount": 10}},
+      "components": {"v": true, "s": true, "m": {"text": "a gem worth 100+ GP", "cost": 10000}},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Artificer (TAF)", "source": "AliFosche"}]},
+      "entries": [
+        "You summon a special homunculus in an unoccupied space within range. This creature uses the Homunculus Servant stat block. If you already have a homunculus from this spell, the homunculus is replaced by the new one. You determine the homunculus's appearance, such as a mechanical-looking bird, winged vial, or miniature animate cauldron. The homunculus is an ally to you and your allies. In combat, it shares your Initiative count, but it takes its turn immediately after yours. It obeys your commands (no action required by you). If you don't issue any, it takes the Dodge action and uses its movement to avoid danger."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["Use the spell slot's level for the spell's level in the stat block."]}
+      ]
+    },
+    {
+      "name": "The Leucotype (TAF)", "source": "AliFosche", "page": 59, "level": 2, "school": "D",
+      "time": [{"number": 1, "unit": "action"}],
+      "range": {"type": "point", "distance": {"type": "self"}},
+      "components": {"v": true, "s": true, "m": {"text": "a silver-coated copper sheet worth 10+ GP, which the spell consumes", "cost": 1000, "consume": true}},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Artificer (TAF)", "source": "AliFosche"}, {"name": "Wizard", "source": "XPHB"}]},
+      "entries": [
+        "Holding the copper sheet used as a component you can magically imprint a perfect image of the scenario before you at the moment of the casting. If you are experiencing hallucinations, perceiving illusions, or otherwise seeing things that are not physically present, those visual phenomena are also captured on the plate exactly as you perceive them.",
+        "{@b Casting as a Circle Spell.} Instead of a still image, you imprint on the copper sheet a scene happening before you that includes moving images and sounds. When you cast this spell you choose a command word that magically activates the recorded scene once used within 5 feet of the sheet. The recorded scene can have a duration up to 10 seconds per secondary caster."
+      ]
+    },
+    {
+      "name": "Zephyr's Strike (TAF)", "source": "AliFosche", "page": 59, "level": 1, "school": "T",
+      "time": [{"number": 1, "unit": "bonus", "condition": "which you take immediately after hitting a target with a Melee or Ranged weapon"}],
+      "range": {"type": "point", "distance": {"type": "self"}},
+      "components": {"v": true},
+      "duration": [{"type": "instant"}],
+      "classes": {"fromClassList": [{"name": "Ranger", "source": "XPHB"}]},
+      "entries": [
+        "The target takes an extra {@damage 1d8} Force damage from the attack. Until the end of your turn, your speed increases by 15 feet and your movement doesn't provoke opportunity attacks."
+      ],
+      "entriesHigherLevel": [
+        {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage increases by {@dice 1d8} for each spell slot level above 1."]}
+      ]
+    }
+  ] }
