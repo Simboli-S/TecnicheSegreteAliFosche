@@ -1096,4 +1096,1744 @@
         {"type": "entries", "name": "Using a Higher-Level Spell Slot", "entries": ["The damage increases by {@dice 1d8} for each spell slot level above 1."]}
       ]
     }
+  ]  ,
+  "subclass": [
+    {
+      "name": "Alchemist (TAF)", "shortName": "Alchemist", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "page": 17, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["healing word|xphb", "ray of sickness|xphb"], "5": ["melf's acid arrow|xphb", "prayer of healing|xphb"], "9": ["fireball|xphb", "mass healing word|xphb"], "13": ["blight|xphb", "death ward|xphb"], "17": ["cloudkill|xphb", "raise dead|xphb"]}}],
+      "subclassFeatures": [
+        "Alchemist Spells|Artificer (TAF)|AliFosche|Alchemist|AliFosche|3",
+        "Tool Proficiency|Artificer (TAF)|AliFosche|Alchemist|AliFosche|3",
+        "Experimental Elixir|Artificer (TAF)|AliFosche|Alchemist|AliFosche|3",
+        "Alchemical Savant|Artificer (TAF)|AliFosche|Alchemist|AliFosche|5",
+        "Restorative Reagents|Artificer (TAF)|AliFosche|Alchemist|AliFosche|9",
+        "Chemical Mastery|Artificer (TAF)|AliFosche|Alchemist|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Armorer (TAF)", "shortName": "Armorer", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "page": 18, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["magic missile|xphb", "thunderwave|xphb"], "5": ["mirror image|xphb", "shatter|xphb"], "9": ["hypnotic pattern|xphb", "lightning bolt|xphb"], "13": ["fire shield|xphb", "greater invisibility|xphb"], "17": ["passwall|xphb", "wall of force|xphb"]}}],
+      "subclassFeatures": [
+        "Armorer Spells|Artificer (TAF)|AliFosche|Armorer|AliFosche|3",
+        "Tools of the Trade|Artificer (TAF)|AliFosche|Armorer|AliFosche|3",
+        "Armor Model|Artificer (TAF)|AliFosche|Armorer|AliFosche|3",
+        "Arcane Armor|Artificer (TAF)|AliFosche|Armorer|AliFosche|3",
+        "Extra Attack|Artificer (TAF)|AliFosche|Armorer|AliFosche|5",
+        "Armor Modifications|Artificer (TAF)|AliFosche|Armorer|AliFosche|9",
+        "Perfected Armor|Artificer (TAF)|AliFosche|Armorer|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Cartographer (TAF)", "shortName": "Cartographer", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "page": 19, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["faerie fire|xphb", "guiding bolt|xphb", "healing word|xphb"], "5": ["locate object|xphb", "mind spike|xphb"], "9": ["call lightning|xphb", "clairvoyance|xphb"], "13": ["banishment|xphb", "locate creature|xphb"], "17": ["scrying|xphb", "teleportation circle|xphb"]}}],
+      "subclassFeatures": [
+        "Cartographer Spells|Artificer (TAF)|AliFosche|Cartographer|AliFosche|3",
+        "Tools of the Trade|Artificer (TAF)|AliFosche|Cartographer|AliFosche|3",
+        "Adventurer's Atlas|Artificer (TAF)|AliFosche|Cartographer|AliFosche|3",
+        "Mapping Magic|Artificer (TAF)|AliFosche|Cartographer|AliFosche|3",
+        "Guided Precision|Artificer (TAF)|AliFosche|Cartographer|AliFosche|5",
+        "Ingenious Movement|Artificer (TAF)|AliFosche|Cartographer|AliFosche|9",
+        "Superior Atlas|Artificer (TAF)|AliFosche|Cartographer|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Forge Adept (TAF)", "shortName": "Forge Adept", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "page": 20, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["armor of agathys|xphb", "wrathful smite|xphb"], "5": ["spiritual weapon|xphb", "warding bond|xphb"], "9": ["beacon of hope|xphb", "remove curse|xphb"], "13": ["death ward|xphb", "fire shield|xphb"], "17": ["banishing smite|xphb", "steel wind strike|xphb"]}}],
+      "subclassFeatures": [
+        "Forge Adept Spells|Artificer (TAF)|AliFosche|Forge Adept|AliFosche|3",
+        "Tool Proficiency|Artificer (TAF)|AliFosche|Forge Adept|AliFosche|3",
+        "Soul Weapon|Artificer (TAF)|AliFosche|Forge Adept|AliFosche|3",
+        "Battle Ready|Artificer (TAF)|AliFosche|Forge Adept|AliFosche|3",
+        "Extra Attack|Artificer (TAF)|AliFosche|Forge Adept|AliFosche|5",
+        "Runes of War|Artificer (TAF)|AliFosche|Forge Adept|AliFosche|9",
+        "Perfect Weapon|Artificer (TAF)|AliFosche|Forge Adept|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Maverick (TAF)", "shortName": "Maverick", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "page": 21, "edition": "one",
+      "subclassFeatures": [
+        "Bonus Proficiency|Artificer (TAF)|AliFosche|Maverick|AliFosche|3",
+        "Arcane Breakthrough|Artificer (TAF)|AliFosche|Maverick|AliFosche|3",
+        "Cantrip Specialist|Artificer (TAF)|AliFosche|Maverick|AliFosche|3",
+        "Eccentric Versatility|Artificer (TAF)|AliFosche|Maverick|AliFosche|5",
+        "Superior Breakthrough|Artificer (TAF)|AliFosche|Maverick|AliFosche|9",
+        "Final Breakthrough|Artificer (TAF)|AliFosche|Maverick|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Path of the Giants (TAF)", "shortName": "Giants", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "page": 23, "edition": "one",
+      "subclassFeatures": [
+        "Giant's Power|Barbarian|XPHB|Giants|AliFosche|3",
+        "Giant's Havoc|Barbarian|XPHB|Giants|AliFosche|3",
+        "Elemental Cleaver|Barbarian|XPHB|Giants|AliFosche|6",
+        "Mighty Impel|Barbarian|XPHB|Giants|AliFosche|10",
+        "Demiurgic Colossus|Barbarian|XPHB|Giants|AliFosche|14"
+      ]
+    },
+    {
+      "name": "Path of the Spirits (TAF)", "shortName": "Spirits", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "page": 23, "edition": "one",
+      "additionalSpells": [{"ability": "wis", "innate": {"10": {"rest": {"1": ["augury|xphb", "clairvoyance|xphb"]}}}}],
+      "subclassFeatures": [
+        "Spiritual Protectors|Barbarian|XPHB|Spirits|AliFosche|3",
+        "Spirit Shield|Barbarian|XPHB|Spirits|AliFosche|6",
+        "Consult the Spirits|Barbarian|XPHB|Spirits|AliFosche|10",
+        "Vengeful Spirits|Barbarian|XPHB|Spirits|AliFosche|14"
+      ]
+    },
+    {
+      "name": "Path of the Storm (TAF)", "shortName": "Storm", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "page": 24, "edition": "one",
+      "additionalSpells": [{"ability": "con", "known": {"3": ["elementalism|xphb#c"]}}],
+      "subclassFeatures": [
+        "Lesser Natural Control|Barbarian|XPHB|Storm|AliFosche|3",
+        "Storm Aura|Barbarian|XPHB|Storm|AliFosche|3",
+        "Storm Soul|Barbarian|XPHB|Storm|AliFosche|6",
+        "Raging Storm|Barbarian|XPHB|Storm|AliFosche|10",
+        "Shielding Aura|Barbarian|XPHB|Storm|AliFosche|14"
+      ]
+    },
+    {
+      "name": "College of Swords (TAF)", "shortName": "Swords", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "page": 26, "edition": "one",
+      "subclassFeatures": [
+        "Swordplay|Bard|XPHB|Swords|AliFosche|3",
+        "Fighting Style|Bard|XPHB|Swords|AliFosche|3",
+        "Blade Flourish|Bard|XPHB|Swords|AliFosche|3",
+        "Extra Attack|Bard|XPHB|Swords|AliFosche|6",
+        "Graceful Riposte|Bard|XPHB|Swords|AliFosche|14"
+      ]
+    },
+    {
+      "name": "College of Whispers (TAF)", "shortName": "Whispers", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "page": 26, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["shadow blade|xge"]}}],
+      "subclassFeatures": [
+        "Psychic Blades|Bard|XPHB|Whispers|AliFosche|3",
+        "Words of Terror|Bard|XPHB|Whispers|AliFosche|3",
+        "Mantle of Whispers|Bard|XPHB|Whispers|AliFosche|6",
+        "Mischievous Afterimage|Bard|XPHB|Whispers|AliFosche|6",
+        "Shadow Lore|Bard|XPHB|Whispers|AliFosche|14"
+      ]
+    },
+    {
+      "name": "Forge Domain (TAF)", "shortName": "Forge", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "page": 28, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["heat metal|xphb", "identify|xphb", "locate object|xphb", "searing smite|xphb"], "5": ["conjure barrage (taf)|alifosche", "protection from energy|xphb"], "7": ["fabricate|xphb", "wall of fire|xphb"], "9": ["animate objects|xphb", "creation|xphb"]}}],
+      "subclassFeatures": [
+        "Forge Domain Spells|Cleric|XPHB|Forge|AliFosche|3",
+        "Master of the Hammer|Cleric|XPHB|Forge|AliFosche|3",
+        "Blazing Shield|Cleric|XPHB|Forge|AliFosche|3",
+        "Soul of the Forge|Cleric|XPHB|Forge|AliFosche|6",
+        "Saint of Forge|Cleric|XPHB|Forge|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Nature Domain (TAF)", "shortName": "Nature", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "page": 29, "edition": "one",
+      "additionalSpells": [{"known": {"3": ["thorn whip|xphb#c"]}, "prepared": {"3": ["absorb elements|xge", "beast sense|xphb", "speak with animals|xphb", "spike growth|xphb"], "5": ["plant growth|xphb", "speak with plants|xphb"], "7": ["grasping vine|xphb", "polymorph|xphb"], "9": ["conjure elemental|xphb", "tree stride|xphb"]}}],
+      "subclassFeatures": [
+        "Nature Domain Spells|Cleric|XPHB|Nature|AliFosche|3",
+        "Acolyte of Nature|Cleric|XPHB|Nature|AliFosche|3",
+        "Elemental Surge|Cleric|XPHB|Nature|AliFosche|3",
+        "Nature Guardian|Cleric|XPHB|Nature|AliFosche|6",
+        "Elemental Sovereign|Cleric|XPHB|Nature|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Tempest Domain (TAF)", "shortName": "Tempest", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "page": 29, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["fog cloud|xphb", "gust of wind|xphb", "shatter|xphb", "thunderous smite|xphb"], "5": ["call lightning|xphb", "sleet storm|xphb"], "7": ["control water|xphb", "ice storm|xphb"], "9": ["cone of cold|xphb", "control winds|xge"]}}],
+      "subclassFeatures": [
+        "Tempest Domain Spells|Cleric|XPHB|Tempest|AliFosche|3",
+        "Wrath of the Storm|Cleric|XPHB|Tempest|AliFosche|3",
+        "Destructive Wrath|Cleric|XPHB|Tempest|AliFosche|3",
+        "Thunderbolt Strike|Cleric|XPHB|Tempest|AliFosche|6",
+        "Stormborn|Cleric|XPHB|Tempest|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Twilight Domain (TAF)", "shortName": "Twilight", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "page": 30, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["faerie fire|xphb", "moonbeam|xphb", "sleep|xphb", "see invisibility|xphb"], "5": ["aura of vitality|xphb", "leomund's tiny hut|xphb"], "7": ["aura of life|xphb", "greater invisibility|xphb"], "9": ["circle of power|xphb", "mislead|xphb"]}}],
+      "subclassFeatures": [
+        "Twilight Domain Spells|Cleric|XPHB|Twilight|AliFosche|3",
+        "Eyes of Night|Cleric|XPHB|Twilight|AliFosche|3",
+        "Twilight Sanctuary|Cleric|XPHB|Twilight|AliFosche|3",
+        "Improved Sanctuary|Cleric|XPHB|Twilight|AliFosche|6",
+        "Twilight Shroud|Cleric|XPHB|Twilight|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Circle of Dreams (TAF)", "shortName": "Dreams", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "page": 32, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["prayer of healing|xphb", "sleep|xphb"], "5": ["leomund's tiny hut|xphb"], "7": ["dimension door|xphb"], "9": ["dream|xphb"]}}],
+      "subclassFeatures": [
+        "Circle of Dreams Spells|Druid|XPHB|Dreams|AliFosche|3",
+        "Balm of the Summer Court|Druid|XPHB|Dreams|AliFosche|3",
+        "Hidden Paths|Druid|XPHB|Dreams|AliFosche|6",
+        "Feywild Resurgence|Druid|XPHB|Dreams|AliFosche|10",
+        "Walker in Dreams|Druid|XPHB|Dreams|AliFosche|14"
+      ]
+    },
+    {
+      "name": "Circle of the Shepherd (TAF)", "shortName": "Shepherd", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "page": 32, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["speak with animals|xphb"], "6": ["summon beast|xphb", "summon fey|xphb"]}}],
+      "subclassFeatures": [
+        "Speech of the Woods|Druid|XPHB|Shepherd|AliFosche|3",
+        "Spirit Totem|Druid|XPHB|Shepherd|AliFosche|3",
+        "Mighty Summoner|Druid|XPHB|Shepherd|AliFosche|6",
+        "Guardian Spirit|Druid|XPHB|Shepherd|AliFosche|10",
+        "Faithful Summons|Druid|XPHB|Shepherd|AliFosche|14"
+      ]
+    },
+    {
+      "name": "Circle of Spores (TAF)", "shortName": "Spores", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "page": 33, "edition": "one",
+      "additionalSpells": [{"known": {"3": ["toll the dead|xge#c"]}, "prepared": {"3": ["blindness/deafness|xphb", "sleep|xphb"], "5": ["animate dead (taf)|alifosche"], "7": ["confusion|xphb"], "9": ["cloudkill|xphb"]}}],
+      "subclassFeatures": [
+        "Circle of Spores Spells|Druid|XPHB|Spores|AliFosche|3",
+        "Halo of Spores|Druid|XPHB|Spores|AliFosche|3",
+        "Symbiotic Entity|Druid|XPHB|Spores|AliFosche|3",
+        "Life Siphon|Druid|XPHB|Spores|AliFosche|6",
+        "Displacing Spores|Druid|XPHB|Spores|AliFosche|10",
+        "Fungal Body|Druid|XPHB|Spores|AliFosche|14"
+      ]
+    },
+    {
+      "name": "Samurai (TAF)", "shortName": "Samurai", "source": "AliFosche", "className": "Fighter", "classSource": "XPHB", "page": 35, "edition": "one",
+      "subclassFeatures": [
+        "Elegant Courtier|Fighter|XPHB|Samurai|AliFosche|3",
+        "Fighting Spirit|Fighter|XPHB|Samurai|AliFosche|3",
+        "Focussed Fighter|Fighter|XPHB|Samurai|AliFosche|7",
+        "Rapid Strike|Fighter|XPHB|Samurai|AliFosche|10",
+        "Tireless Spirit|Fighter|XPHB|Samurai|AliFosche|15",
+        "Strength Before Death|Fighter|XPHB|Samurai|AliFosche|18"
+      ]
+    },
+    {
+      "name": "Warrior of the Drunken Master (TAF)", "shortName": "Drunken Master", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "page": 36, "edition": "one",
+      "subclassFeatures": [
+        "Bonus Proficiencies|Monk|XPHB|Drunken Master|AliFosche|3",
+        "Drunken Technique|Monk|XPHB|Drunken Master|AliFosche|3",
+        "Mystic Brew|Monk|XPHB|Drunken Master|AliFosche|6",
+        "Master Brewer|Monk|XPHB|Drunken Master|AliFosche|11",
+        "Intoxicated Frenzy|Monk|XPHB|Drunken Master|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Warrior of the Kensei (TAF)", "shortName": "Kensei", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "page": 36, "edition": "one",
+      "subclassFeatures": [
+        "Kensei Weapon|Monk|XPHB|Kensei|AliFosche|3",
+        "Path of the Kensei|Monk|XPHB|Kensei|AliFosche|3",
+        "One with the Blade|Monk|XPHB|Kensei|AliFosche|6",
+        "Sharpen the Blade|Monk|XPHB|Kensei|AliFosche|11",
+        "Kensei Master|Monk|XPHB|Kensei|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Warrior of the Sun Soul (TAF)", "shortName": "Sun Soul", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "page": 37, "edition": "one",
+      "subclassFeatures": [
+        "Radiant Awakening|Monk|XPHB|Sun Soul|AliFosche|3",
+        "Searing Arc Strike|Monk|XPHB|Sun Soul|AliFosche|6",
+        "Searing Sunburst|Monk|XPHB|Sun Soul|AliFosche|11",
+        "Sun Avatar|Monk|XPHB|Sun Soul|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Oath of Conquest (TAF)", "shortName": "Conquest", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "page": 39, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["armor of agathys|xphb", "command|xphb"], "5": ["spiritual weapon|xphb", "suggestion|xphb"], "9": ["dispel magic|xphb", "fear|xphb"], "13": ["death ward|xphb", "doomtide|frhof"], "17": ["hold monster|xphb", "yolande's regal presence|xphb"]}}],
+      "subclassFeatures": [
+        "Oath of Conquest Spells|Paladin|XPHB|Conquest|AliFosche|3",
+        "Conquering Presence|Paladin|XPHB|Conquest|AliFosche|3",
+        "Aura of Conquest|Paladin|XPHB|Conquest|AliFosche|7",
+        "Scornful Rebuke|Paladin|XPHB|Conquest|AliFosche|15",
+        "Invincible Conqueror|Paladin|XPHB|Conquest|AliFosche|20"
+      ]
+    },
+    {
+      "name": "Oath of Redemption (TAF)", "shortName": "Redemption", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "page": 39, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["sanctuary|xphb", "sleep|xphb"], "5": ["calm emotions|xphb", "prayer of healing|xphb"], "9": ["counterspell|xphb", "hypnotic pattern|xphb"], "13": ["aura of life|xphb", "otiluke's resilient sphere|xphb"], "17": ["hold monster|xphb", "wall of force|xphb"]}}],
+      "subclassFeatures": [
+        "Oath of Redemption Spells|Paladin|XPHB|Redemption|AliFosche|3",
+        "Rebuke Violence|Paladin|XPHB|Redemption|AliFosche|3",
+        "Aura of the Guardian|Paladin|XPHB|Redemption|AliFosche|7",
+        "Protective Spirit|Paladin|XPHB|Redemption|AliFosche|15",
+        "Emissary of Redemption|Paladin|XPHB|Redemption|AliFosche|20"
+      ]
+    },
+    {
+      "name": "Drakewarden (TAF)", "shortName": "Drakewarden", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "page": 41, "edition": "one",
+      "additionalSpells": [{"known": {"3": ["thaumaturgy|xphb#c"]}, "prepared": {"3": ["feather fall|xphb"], "5": ["dragon's breath|xge"], "9": ["fear|xphb"], "13": ["hallucinatory terrain|xphb"], "17": ["summon dragon|xphb"]}}],
+      "subclassFeatures": [
+        "Drakewarden Spells|Ranger|XPHB|Drakewarden|AliFosche|3",
+        "Draconic Gift|Ranger|XPHB|Drakewarden|AliFosche|3",
+        "Drake Companion|Ranger|XPHB|Drakewarden|AliFosche|3",
+        "Bond of Fang and Scale|Ranger|XPHB|Drakewarden|AliFosche|7",
+        "Drake's Breath|Ranger|XPHB|Drakewarden|AliFosche|11",
+        "Perfected Bond|Ranger|XPHB|Drakewarden|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Horizon Walker (TAF)", "shortName": "Horizon Walker", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "page": 42, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["protection from evil and good|xphb"], "5": ["misty step|xphb"], "9": ["haste|xphb"], "13": ["gate seal|sato"], "17": ["teleportation circle|xphb"]}}],
+      "subclassFeatures": [
+        "Horizon Walker Spells|Ranger|XPHB|Horizon Walker|AliFosche|3",
+        "Planar Perception|Ranger|XPHB|Horizon Walker|AliFosche|3",
+        "Planar Warrior|Ranger|XPHB|Horizon Walker|AliFosche|3",
+        "Distant Strikes|Ranger|XPHB|Horizon Walker|AliFosche|7",
+        "Ethereal Step|Ranger|XPHB|Horizon Walker|AliFosche|11",
+        "Create Portal|Ranger|XPHB|Horizon Walker|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Monster Slayer (TAF)", "shortName": "Monster Slayer", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "page": 43, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["protection from evil and good|xphb"], "5": ["zone of truth|xphb"], "9": ["dispel magic|xphb"], "13": ["locate creature|xphb"], "17": ["greater restoration|xphb"]}}],
+      "subclassFeatures": [
+        "Monster Slayer Spells|Ranger|XPHB|Monster Slayer|AliFosche|3",
+        "Slayer's Sense|Ranger|XPHB|Monster Slayer|AliFosche|3",
+        "Slayer's Prey|Ranger|XPHB|Monster Slayer|AliFosche|3",
+        "Supernatural Defence|Ranger|XPHB|Monster Slayer|AliFosche|7",
+        "Esoteric Recall|Ranger|XPHB|Monster Slayer|AliFosche|11",
+        "Magic-User Nemesis|Ranger|XPHB|Monster Slayer|AliFosche|11",
+        "Slayer's Counter|Ranger|XPHB|Monster Slayer|AliFosche|15"
+      ]
+    },
+    {
+      "name": "Inquisitive (TAF)", "shortName": "Inquisitive", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "page": 45, "edition": "one",
+      "subclassFeatures": [
+        "Insightful Fighting|Rogue|XPHB|Inquisitive|AliFosche|3",
+        "Steady Senses|Rogue|XPHB|Inquisitive|AliFosche|3",
+        "Insightful Strikes|Rogue|XPHB|Inquisitive|AliFosche|9",
+        "Unerring Eye|Rogue|XPHB|Inquisitive|AliFosche|13",
+        "Eye for Weakness|Rogue|XPHB|Inquisitive|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Mastermind (TAF)", "shortName": "Mastermind", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "page": 45, "edition": "one",
+      "subclassFeatures": [
+        "Master of Intrigue|Rogue|XPHB|Mastermind|AliFosche|3",
+        "Master of Tactics|Rogue|XPHB|Mastermind|AliFosche|3",
+        "Superior Tactics|Rogue|XPHB|Mastermind|AliFosche|9",
+        "Misdirection|Rogue|XPHB|Mastermind|AliFosche|13",
+        "Final Tactic|Rogue|XPHB|Mastermind|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Scout (TAF)", "shortName": "Scout", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "page": 46, "edition": "one",
+      "subclassFeatures": [
+        "Skirmisher|Rogue|XPHB|Scout|AliFosche|3",
+        "Survivalist|Rogue|XPHB|Scout|AliFosche|3",
+        "Superior Mobility|Rogue|XPHB|Scout|AliFosche|9",
+        "Ambush Master|Rogue|XPHB|Scout|AliFosche|13",
+        "Sudden Strike|Rogue|XPHB|Scout|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Swashbuckler (TAF)", "shortName": "Swashbuckler", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "page": 47, "edition": "one",
+      "subclassFeatures": [
+        "Fancy Footwork|Rogue|XPHB|Swashbuckler|AliFosche|3",
+        "Rakish Audacity|Rogue|XPHB|Swashbuckler|AliFosche|3",
+        "Panache|Rogue|XPHB|Swashbuckler|AliFosche|9",
+        "Dashing Strikes|Rogue|XPHB|Swashbuckler|AliFosche|13",
+        "Master Duelist|Rogue|XPHB|Swashbuckler|AliFosche|17"
+      ]
+    },
+    {
+      "name": "Divine Sorcery (TAF)", "shortName": "Divine", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "page": 48, "edition": "one",
+      "subclassFeatures": [
+        "Divine Magic|Sorcerer|XPHB|Divine|AliFosche|3",
+        "Favored by the Gods|Sorcerer|XPHB|Divine|AliFosche|3",
+        "Empowered Healing|Sorcerer|XPHB|Divine|AliFosche|6",
+        "Otherworldly Wings|Sorcerer|XPHB|Divine|AliFosche|14",
+        "Unearthly Recovery|Sorcerer|XPHB|Divine|AliFosche|18"
+      ]
+    },
+    {
+      "name": "Lunar Sorcery (TAF)", "shortName": "Lunar", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "page": 49, "edition": "one",
+      "additionalSpells": [{"known": {"3": ["starry wisp|xphb#c"]}, "prepared": {"3": ["lesser restoration|xphb", "sanctuary|xphb", "blindness/deafness|xphb", "dissonant whispers|xphb", "alter self|xphb", "longstrider|xphb"], "5": ["dispel magic|xphb", "fear|xphb", "major image|xphb"], "7": ["divination|xphb", "confusion|xphb", "hallucinatory terrain|xphb"], "9": ["greater restoration|xphb", "hold monster|xphb", "mislead|xphb"]}}],
+      "subclassFeatures": [
+        "Lunar Embodiment|Sorcerer|XPHB|Lunar|AliFosche|3",
+        "Moon Fire|Sorcerer|XPHB|Lunar|AliFosche|3",
+        "Lunar Boons|Sorcerer|XPHB|Lunar|AliFosche|6",
+        "Waxing and Waning|Sorcerer|XPHB|Lunar|AliFosche|6",
+        "Lunar Empowerment|Sorcerer|XPHB|Lunar|AliFosche|14",
+        "Lunar Phenomenon|Sorcerer|XPHB|Lunar|AliFosche|18"
+      ]
+    },
+    {
+      "name": "Storm Sorcery (TAF)", "shortName": "Storm", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "page": 50, "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["feather fall|xphb", "fog cloud|xphb", "gust of wind|xphb", "rime's binding ice|ftd"], "5": ["lightning bolt|xphb", "sleet storm|xphb"], "7": ["control water|xphb", "otiluke's resilient sphere|xphb"], "9": ["cone of cold|xphb", "conjure elemental|xphb"]}}],
+      "subclassFeatures": [
+        "Storm Magic|Sorcerer|XPHB|Storm|AliFosche|3",
+        "Wind Speaker|Sorcerer|XPHB|Storm|AliFosche|3",
+        "Tempestuous Magic|Sorcerer|XPHB|Storm|AliFosche|3",
+        "Heart of the Storm|Sorcerer|XPHB|Storm|AliFosche|6",
+        "Wind Soul|Sorcerer|XPHB|Storm|AliFosche|14",
+        "Storm's Fury|Sorcerer|XPHB|Storm|AliFosche|18"
+      ]
+    },
+    {
+      "name": "Hexblade Patron (TAF)", "shortName": "Hexblade", "source": "AliFosche", "className": "Warlock", "classSource": "XPHB", "edition": "one",
+      "additionalSpells": [{"prepared": {"3": ["arcane vigor|xphb", "hex|xphb", "spiritual weapon|xphb", "wrathful smite|xphb"], "5": ["bestow curse|xphb", "conjure barrage (taf)|alifosche"], "7": ["freedom of movement|xphb", "staggering smite|xphb"], "9": ["animate objects|xphb", "steel wind strike|xphb"]}}],
+      "subclassFeatures": [
+        "Hexblade Spells|Warlock|XPHB|Hexblade|AliFosche|3",
+        "Hexblade's Curse|Warlock|XPHB|Hexblade|AliFosche|3",
+        "Unyielding Will|Warlock|XPHB|Hexblade|AliFosche|3",
+        "Malign Brutality|Warlock|XPHB|Hexblade|AliFosche|6",
+        "Armor of Hexes|Warlock|XPHB|Hexblade|AliFosche|10",
+        "Masterful Hex|Warlock|XPHB|Hexblade|AliFosche|14"
+      ]
+    },
+    {
+      "name": "War Mage (TAF)", "shortName": "War Mage", "source": "AliFosche", "className": "Wizard", "classSource": "XPHB", "page": 54, "edition": "one",
+      "additionalSpells": [{"prepared": {"6": ["counterspell|xphb"]}}],
+      "subclassFeatures": [
+        "Arcane Deflection|Wizard|XPHB|War Mage|AliFosche|3",
+        "Tactical Wit|Wizard|XPHB|War Mage|AliFosche|3",
+        "Power Surge|Wizard|XPHB|War Mage|AliFosche|6",
+        "Spell Breaker|Wizard|XPHB|War Mage|AliFosche|6",
+        "Durable Deflection|Wizard|XPHB|War Mage|AliFosche|10",
+        "Deflecting Shroud|Wizard|XPHB|War Mage|AliFosche|14"
+      ]
+    }
+  ]  ,
+  "subclassFeature": [
+    {
+      "name": "Alchemist Spells", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Alchemist", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach an Artificer level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Artificer Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Healing Word|xphb}, {@spell Ray of Sickness|xphb}"],
+          ["5", "{@spell Melf's Acid Arrow|xphb}, {@spell Prayer of Healing|xphb}"],
+          ["9", "{@spell Fireball|xphb}, {@spell Mass Healing Word|xphb}"],
+          ["13", "{@spell Blight|xphb}, {@spell Death Ward|xphb}"],
+          ["17", "{@spell Cloudkill|xphb}, {@spell Raise Dead|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Tool Proficiency", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Alchemist", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency with {@item Alchemist's Supplies|xphb} or another type of artisan's tools of your choice."]
+    },
+    {
+      "name": "Experimental Elixir", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Alchemist", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You can prepare special vials to contain powerful potions called Experimental Elixirs. You can only have a number of vials up to your Intelligence modifier. When you finish a Long rest, you can fill your vials with elixirs rolling on the Experimental Elixir Table. At the start of your turn spend a spell slot and fill a number of vials equal to the spell slot level spent with Experimental Elixirs of your choice. A creature holding a vial can drink the elixir or administer it to a willing creature as a Bonus Action.",
+        {"type": "table", "caption": "Experimental Elixir Table", "colLabels": ["1d6", "Effect"], "colStyles": ["col-1 text-center", "col-11"], "rows": [
+          ["1", "{@b Healing.} The drinker regains {@dice 2d8} plus your Intelligence modifier hit points. The number of hit points restored increases to {@dice 3d8} at Artificer level 9 and {@dice 4d8} at level 15."],
+          ["2", "{@b Swiftness.} The drinker's Speed increases by 10 feet for 1 hour. This extra speed increases when you reach Artificer levels 9 (15 feet) and 15 (20 feet)."],
+          ["3", "{@b Resilience.} The drinker gains a +1 bonus to AC for 10 minutes. The duration increases to 1 hour at Artificer level 9 and to 8 hours at level 15."],
+          ["4", "{@b Boldness.} The drinker adds {@dice 1d4} to the attack rolls or saving throws for 1 minute. The duration increases to 10 minutes at Artificer level 9 and to 1 hour at level 15."],
+          ["5", "{@b Flight.} The drinker gains 15 feet of Fly Speed for 10 minutes. The Fly Speed increases to 20 feet at Artificer level 9 and to 30 feet at level 15."],
+          ["6", "{@b Transformation.} The drinker gains the effect of {@spell Alter Self|xphb} for 10 minutes. The duration increases to 1 hour at Artificer level 9 and to 8 hours at level 15."]
+        ]}
+      ]
+    },
+    {
+      "name": "Alchemical Savant", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Alchemist", "subclassSource": "AliFosche", "level": 5,
+      "entries": [
+        "You're an expert in the use of chemicals to heal or harm. You gain the following benefits:",
+        {"type": "list", "items": [
+          "{@b Empowered Alchemy.} You can add your Intelligence modifier to one roll of your Artificer spells that restore hit points or deal acid, fire or poison damage.",
+          "{@b Chemical Toss.} As a Bonus Action, make a spell attack against a creature within 30 feet of you. On a hit, the attack deals {@damage 2d6} + your Intelligence modifier acid damage."
+        ]}
+      ]
+    },
+    {
+      "name": "Restorative Reagents", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Alchemist", "subclassSource": "AliFosche", "level": 9,
+      "entries": ["Your potions gain restorative properties. When a creature gains the effect of one of your Experimental Elixirs, it gains temporary hit points equal to {@dice 2d6} + your intelligence modifier. Also, you can end one effect causing it to be {@condition blinded|xphb}, {@condition paralyzed|xphb}, or {@condition poisoned|xphb}."]
+    },
+    {
+      "name": "Chemical Mastery", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Alchemist", "subclassSource": "AliFosche", "level": 15,
+      "entries": [
+        "Your neverending research on alchemy grants you the following benefits.",
+        {"type": "list", "items": [
+          "{@b Chemical Resistance.} You gain Resistance to Acid damage and Poison damage. You also gain Immunity to the {@condition poisoned|xphb} condition.",
+          "{@b Conjured Cauldron.} You can cast {@spell Tasha's Bubbling Cauldron|xphb} without expending a spell slot, without preparing the spell, and without Material components, provided you use Alchemist's Supplies as the Spellcasting Focus. Once you use this feature, you can't use it again until you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Armorer Spells", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Armorer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach an Artificer level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Artificer Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Magic Missile|xphb}, {@spell Thunderwave|xphb}"],
+          ["5", "{@spell Mirror Image|xphb}, {@spell Shatter|xphb}"],
+          ["9", "{@spell Hypnotic Pattern|xphb}, {@spell Lightning Bolt|xphb}"],
+          ["13", "{@spell Fire Shield|xphb}, {@spell Greater Invisibility|xphb}"],
+          ["17", "{@spell Passwall|xphb}, {@spell Wall of Force|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Tools of the Trade", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Armorer", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain training with heavy armor and proficiency with {@item Smith's Tools|xphb}. If you're already proficient in this tool, you gain proficiency with another type of Artisan's Tools of your choice."]
+    },
+    {
+      "name": "Armor Model", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Armorer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you don your arcane armor, choose one of the following armor models: Guardian or Infiltrator. The model you choose gives you special benefits while you wear it.",
+        {"type": "entries", "name": "Guardian", "entries": [
+          "{@b Thunder Gauntlets.} You can use Intelligence instead of Strength for the attack and damage rolls of your unarmed strikes. You can roll {@damage 1d8} in place of their normal damage and you can deal Thunder or Bludgeoning damage (your choice) when you deal damage with your unarmed strikes. A creature you hit has disadvantage on attack rolls against targets other than you until the start of your next turn.",
+          "{@b Defensive Field.} As a Bonus Action, you can gain Temporary Hit Points equal to your Artificer level. You can use this feature a number of times equal to your Intelligence modifier (minimum of once) and you regain all expended uses when you finish a Long Rest."
+        ]},
+        {"type": "entries", "name": "Infiltrator", "entries": [
+          "{@b Lightning Launcher.} A gemlike node appears on your armor. It is a simple ranged weapon (range 60/120) that uses your Intelligence for attack and damage rolls. On a hit, it deals {@damage 2d6} lightning damage and applies the Vex mastery. Once every turn, on a hit you can deal {@damage 1d6} extra lightning damage.",
+          "{@b Powered Steps.} Your walking speed increases by 10 feet and you gain advantage on Dexterity ({@skill Stealth|xphb}) ability checks."
+        ]}
+      ]
+    },
+    {
+      "name": "Arcane Armor", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Armorer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you don a suit of armor you can transform it into your Arcane Armor. You gain the following benefits while wearing this armor.",
+        {"type": "list", "items": [
+          "You ignore the armor's Strength requirement.",
+          "You can don or doff the armor as a Utilize action.",
+          "You can use the Arcane Armor as a Spellcasting Focus for your Artificer spells."
+        ]}
+      ]
+    },
+    {
+      "name": "Extra Attack", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Armorer", "subclassSource": "AliFosche", "level": 5,
+      "entries": ["You can attack twice, rather than once, whenever you take the Attack action."]
+    },
+    {
+      "name": "Armor Modifications", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Armorer", "subclassSource": "AliFosche", "level": 9,
+      "entries": ["Your Arcane Armor counts as separate items for the purposes of your Infuse Items feature: armor, boots, helmet and weapon. Each of those items can bear one of your infusions, and the infusions transfer over if you change your armor's model. Moreover, the number of items you can infuse increases by 2, but those extra items must be part of your Arcane Armor."]
+    },
+    {
+      "name": "Perfected Armor", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Armorer", "subclassSource": "AliFosche", "level": 15,
+      "entries": [
+        "Your Arcane Armor gains additional benefits based on its model, as shown below.",
+        {"type": "list", "items": [
+          "{@b Guardian.} When a Huge or smaller creature you can see ends its turn within 30 feet of you, you can use your reaction to pull it up to 25 feet directly to an unoccupied space. If you pull the target to a space within 5 feet of you, you can make a melee attack against it as part of this reaction.",
+          "{@b Infiltrator.} A creature hit by your Lightning Launcher has disadvantage on attack rolls against you. Also, the next attack roll against it has advantage, and deals {@damage 2d6} extra lightning damage on a hit."
+        ]}
+      ]
+    },
+    {
+      "name": "Cartographer Spells", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Cartographer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach an Artificer level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Artificer Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Faerie Fire|xphb}, {@spell Guiding Bolt|xphb}, {@spell Healing Word|xphb}"],
+          ["5", "{@spell Locate Object|xphb}, {@spell Mind Spike|xphb}"],
+          ["9", "{@spell Call Lightning|xphb}, {@spell Clairvoyance|xphb}"],
+          ["13", "{@spell Banishment|xphb}, {@spell Locate Creature|xphb}"],
+          ["17", "{@spell Scrying|xphb}, {@spell Teleportation Circle|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Tools of the Trade", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Cartographer", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency with {@item Calligrapher's Supplies|xphb} and {@item Cartographer's Tools|xphb}. If you're already proficient in this tool, you gain proficiency with another type of Artisan's Tools of your choice."]
+    },
+    {
+      "name": "Adventurer's Atlas", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Cartographer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Whenever you finish a Long Rest, you can create a set of magical maps by touching a number of creatures equal to 1 plus your Intelligence modifier. Each target receives a magical map that lasts until you die or until you use this feature again. While carrying the map, a creature gains the following benefits.",
+        {"type": "list", "items": [
+          "{@b Awareness.} The creature adds {@dice 1d4} to its Initiative rolls.",
+          "{@b Positioning.} The creature knows the location of all other map holders that are on the same plane of existence as itself. When casting a spell or creating an effect that requires seeing the target, a map holder can target another map holder regardless of sight or cover, so long as it is still within the effect's range."
+        ]}
+      ]
+    },
+    {
+      "name": "Mapping Magic", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Cartographer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Illuminated Cartography.} You can cast {@spell Guiding Bolt|xphb} without expending a spell slot. You can do so a number of times equal to your Intelligence modifier (minimum of once), and you regain all expended uses when you finish a Long rest.",
+          "{@b Portal Jump.} On your turn, you can spend an amount of movement equal to half your Speed (round down) to teleport to an unoccupied space you can see within 15 feet of yourself or within 5 feet of a creature that is within 30 feet of you and holding one of your Adventurer's Atlas maps. You can't use this benefit if your Speed is 0."
+        ]}
+      ]
+    },
+    {
+      "name": "Guided Precision", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Cartographer", "subclassSource": "AliFosche", "level": 5,
+      "entries": ["Once per turn, whenever you deal damage with a spell from your Cartographer Spells list, you can add your Intelligence modifier to one damage roll of the spell."]
+    },
+    {
+      "name": "Ingenious Movement", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Cartographer", "subclassSource": "AliFosche", "level": 9,
+      "entries": ["When you use your Flash of Genius, you or a willing creature of your choice that you can see within 30 feet of yourself can teleport up to 30 feet to an unoccupied space you can see as part of that same Reaction."]
+    },
+    {
+      "name": "Superior Atlas", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Cartographer", "subclassSource": "AliFosche", "level": 15,
+      "entries": [
+        "Your Adventurer's Atlas improves, gaining the following benefits.",
+        {"type": "list", "items": [
+          "{@b Safe Haven.} When a map holder would be reduced to 0 hit points but not killed outright, that creature can destroy its map. The creature's hit points instead change to a number equal to twice your Artificer level, and the creature is teleported to an unoccupied space within 5 feet of you or another map holder of its choice.",
+          "{@b Unerring Path.} You can cast {@spell Find the Path|xphb} without expending a spell slot, without preparing the spell, and without needing spell components. Once you use this benefit, you can't use it again until you finish a Long Rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Forge Adept Spells", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Forge Adept", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach an Artificer level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Artificer Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Armor of Agathys|xphb}, {@spell Wrathful Smite|xphb}"],
+          ["5", "{@spell Spiritual Weapon|xphb}, {@spell Warding Bond|xphb}"],
+          ["9", "{@spell Beacon of Hope|xphb}, {@spell Remove Curse|xphb}"],
+          ["13", "{@spell Death Ward|xphb}, {@spell Fire Shield|xphb}"],
+          ["17", "{@spell Banishing Smite|xphb}, {@spell Steel Wind Strike|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Tool Proficiency", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Forge Adept", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency with {@item Smith's Tools|xphb}. If you're already proficient in this tool, you gain proficiency with another type of Artisan's Tools of your choice."]
+    },
+    {
+      "name": "Soul Weapon", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Forge Adept", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "At the end of a Long Rest, you can imbue a weapon with a fraction of your spirit. A weapon you touch becomes your Soul Weapon and gains the following features.",
+        {"type": "list", "items": [
+          "{@b Combat Mastery.} You can use its Weapon Mastery property.",
+          "{@b Weapon Improvement.} You have a +1 bonus to attack and damage rolls made with it. This bonus increases to +2 at Artificer level 9 and to +3 at level 14."
+        ]},
+        "The weapon loses these attributes if you die or use this feature again."
+      ]
+    },
+    {
+      "name": "Battle Ready", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Forge Adept", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Your combat training and your experiments with magic have paid off in two ways:",
+        {"type": "list", "items": [
+          "{@b Weapon Knowledge.} You gain proficiency with Martial weapons. You can use martial weapons as a Spellcasting Focus for your Artificer spells.",
+          "{@b Arcane Empowerment.} When you attack with a magic weapon, you can use your Intelligence modifier, instead of Strength or Dexterity, for the attack and damage rolls."
+        ]}
+      ]
+    },
+    {
+      "name": "Extra Attack", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Forge Adept", "subclassSource": "AliFosche", "level": 5,
+      "entries": ["You can attack twice, rather than once, whenever you take the Attack action."]
+    },
+    {
+      "name": "Runes of War", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Forge Adept", "subclassSource": "AliFosche", "level": 9,
+      "entries": ["You manifest a magical aura in a 30-foot Emanation. While in the aura, you and your allies deal an extra {@damage 1d4} Psychic damage when hitting with a weapon or an Unarmed Strike. Once you use this feature, you can't use it again until you finish a Long Rest, unless you expend a spell slot of level 3+ (no action required) to restore the use of it."]
+    },
+    {
+      "name": "Perfect Weapon", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Forge Adept", "subclassSource": "AliFosche", "level": 15,
+      "entries": ["Your Soul Weapon deals an extra {@damage 1d6} Psychic damage on a hit. In addition, the first time you attack with your Soul Weapon on each of your turns, you can transfer some or all of the weapon's bonus to your Armor Class. For example, you could reduce the bonus to your attack rolls and damage rolls to +1 and gain a +2 bonus to Armor Class. The adjusted bonuses remain in effect until the start of your next turn."]
+    },
+    {
+      "name": "Bonus Proficiency", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Maverick", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency in one skill or one Artisan's Tool of your choice."]
+    },
+    {
+      "name": "Arcane Breakthrough", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Maverick", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain amazing insights into spell effects beyond the reach of most artificers. Choose one of the following classes: Cleric, Druid or Wizard. This class's spells become part of your Breakthrough List. You can choose another class to add to your Breakthrough List at level 5 and level 9. When you prepare your spells, you can prepare one additional spell for each level and those spells must be chosen from your Breakthrough List. You can cast each of those spells once without expending a spell slot and regain the ability to do so when you finish a Long Rest. The spells of your Breakthrough List are considered to be Artificer spells for you, and Intelligence is your spellcasting ability for them."]
+    },
+    {
+      "name": "Cantrip Specialist", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Maverick", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You studied the basics of spellcasting more than most, gaining the following benefits.",
+        {"type": "list", "items": [
+          "{@b Cantrip Prototype.} You learn one cantrip from your Breakthrough List. At the end of a Long rest, you can change that cantrip with another from your Breakthrough List.",
+          "{@b Arcane Spark.} When you deal damage with a cantrip, you can roll one of its damage dice again and add it to the damage total."
+        ]}
+      ]
+    },
+    {
+      "name": "Eccentric Versatility", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Maverick", "subclassSource": "AliFosche", "level": 5,
+      "entries": ["As a Bonus Action, you can cast one spell of your choice. This spell must be from your Breakthrough List and require an action to be cast. You can use this feature a number of times equal to your Intelligence modifier (minimum of once) and regain all expended uses when you finish a Long rest."]
+    },
+    {
+      "name": "Superior Breakthrough", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Maverick", "subclassSource": "AliFosche", "level": 9,
+      "entries": ["When you finish a Long rest, choose a spell from your Breakthrough List of a level equal to half your Artificer level (rounded up) up to level 7. You can cast the chosen spell once without expending a spell slot."]
+    },
+    {
+      "name": "Final Breakthrough", "source": "AliFosche", "className": "Artificer (TAF)", "classSource": "AliFosche", "subclassShortName": "Maverick", "subclassSource": "AliFosche", "level": 15,
+      "entries": ["When you cast one of your Artificer or Breakthrough spells, you can do so as if the spell was cast using a spell slot two levels higher than the spell slot you expend. You can use this feature a number of times equal to your Intelligence modifier (minimum of once) and regain all expended uses after you finish a Long rest."]
+    },
+    {
+      "name": "Giant's Power", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Giants", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You know {@language Giant|xphb} or another language of your choice, if you already know it. You learn the {@spell Druidcraft|xphb} or {@spell Thaumaturgy|xphb} cantrip and Strength it's your spellcasting ability for it."]
+    },
+    {
+      "name": "Giant's Havoc", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Giants", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Your rage channels the primal might of giants. While raging, you gain the following benefits:",
+        {"type": "list", "items": [
+          "{@b Improved Reach.} The reach of your attacks is increased by 5 feet.",
+          "{@b Mighty Stature.} If you are smaller than Large, you become Large along with anything you are wearing. If you lack the room to become Large, your size doesn't change."
+        ]}
+      ]
+    },
+    {
+      "name": "Elemental Cleaver", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Giants", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "You bond with the elemental might of giants to infuse weapons with primordial energy. When you enter your rage, you can give the following benefits to a weapon you're holding.",
+        {"type": "list", "items": [
+          "{@b Primal Power.} Choose one of the following damage types: Cold, Fire, Lightning or Thunder. Once every turn, the weapon deals {@damage 1d12} extra damage of the chosen type.",
+          "{@b Returning.} The weapon gains the thrown property (20/60). If you throw the weapon, it reappears in your hand the instant after it hits or misses a target."
+        ]},
+        "The infused weapon's benefits are suppressed while a creature other than you wields it."
+      ]
+    },
+    {
+      "name": "Mighty Impel", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Giants", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["Your strength allows you to hurl creatures on the battlefield. While raging, you can use a Bonus Action to force a Large or smaller creature within your reach to make a Strength saving throw (DC equals 8 plus your Strength modifier and proficiency bonus). On a failed save, the creature is moved to an unoccupied space you can see within 30 feet of you."]
+    },
+    {
+      "name": "Demiurgic Colossus", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Giants", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["The primordial power of your rage intensifies. When you rage, your reach increases by 10 feet, your size can increase to Large or Huge (your choice) and the extra damage dealt by your Elemental Cleaver feature increases to {@damage 2d12}."]
+    },
+    {
+      "name": "Spiritual Protectors", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Spirits", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Your Rage summons spectral warriors to your aid. While your Rage is active, once every turn when you hit a creature with a weapon or an Unarmed Strike, it becomes the target of the spirits, which causes the following effects.",
+        {"type": "list", "items": [
+          "{@b Distract.} Until the start of your next turn, the target has Disadvantage attack rolls against targets other than you or another Barbarian who has this feature.",
+          "{@b Protect.} The next time the target hits a creature other than you with an attack before the end of its next turn, that creature has Resistance to the attack's damage.",
+          "{@b Strike.} The target takes an extra {@damage 1d6} Force damage (your choice)."
+        ]}
+      ]
+    },
+    {
+      "name": "Spirit Shield", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Spirits", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["Your guardian spirits can provide supernatural protection to those you defend. While your Rage is active, when another creature you can see within 30 feet of you takes damage, you can take a Reaction to reduce that damage. To determine the amount the damage is reduced by, roll a number of d6s equal to your Rage Damage bonus, and add them together."]
+    },
+    {
+      "name": "Consult the Spirits", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Spirits", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["You gain the ability to consult with your guardian spirits as a Magic Action. When you do so, you cast the {@spell Augury|xphb} or {@spell Clairvoyance|xphb} spell, without expending a spell slot or needing Material components. Rather than creating a spherical sensor, this use of Clairvoyance invisibly summons one of your guardian spirits to the chosen location. Wisdom is your spellcasting ability for these spells. After you cast either spell in this way, you can't use this feature again until you finish a Short or Long Rest."]
+    },
+    {
+      "name": "Vengeful Spirits", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Spirits", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["Your spirits grow powerful enough to retaliate. When you use your Spirit Shield to reduce the damage of an attack, the attacker takes an amount of Force damage equal to the damage that your Spirit Shield prevents."]
+    },
+    {
+      "name": "Lesser Natural Control", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You learn the {@spell Elementalism|xphb} cantrip, Constitution is your spellcasting modifier for it."]
+    },
+    {
+      "name": "Storm Aura", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Whenever you activate your Rage, choose Desert, Sea, or Tundra. You extend an aura in a 10-foot Emanation originating from yourself for the duration of your Rage. Your aura has an effect that activates when you enter your Rage and again at the start of each of your turns. The effect depends on the chosen environment, as detailed below. If your Aura requires a saving throw, the DC equals 8 plus your Constitution modifier and your proficiency bonus.",
+        {"type": "list", "items": [
+          "{@b Desert.} Roll a number of d6s equal to your Rage damage bonus and add them together. Each creature of your choice in the aura must succeed on a Dexterity saving throw or take fire damage equal to the number rolled.",
+          "{@b Sea.} Roll a number of d8s equal to your Rage damage bonus and add them together. One creature of your choice within your aura must make a Dexterity saving throw, taking lightning damage equal to the number rolled on a failed save or half as much on a successful one.",
+          "{@b Tundra.} Roll a number of d6s equal to your Rage damage bonus and add them together. One creature of your choice within your aura must succeed on a Strength saving throw or it subtracts the number rolled from the next damage roll it makes before the start of your next turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Storm Soul", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "When you finish a Long or Short rest, choose one of the following benefits that lasts until you use this feature again.",
+        {"type": "list", "items": [
+          "{@b Desert.} You gain Resistance to Fire damage, and as a Magic action you can touch a flammable object that isn't being worn or carried and cause it to start burning.",
+          "{@b Sea.} You gain Resistance to Lightning damage, can breathe underwater, and gain a Swim Speed equal to your Speed.",
+          "{@b Tundra.} You gain Resistance to Cold damage. As a Magic action you can touch water to turn an unoccupied 5-foot Cube of it into ice, which melts after 1 minute."
+        ]}
+      ]
+    },
+    {
+      "name": "Raging Storm", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 10,
+      "entries": [
+        "The power of the storm you channel grows mightier, lashing out at your foes, and the effect is based on the environment you choose for your Storm Aura.",
+        {"type": "list", "items": [
+          "{@b Desert.} When a creature fails its saving throw against your Storm Aura effect, it is engulfed with flames. For 1 minute the target takes {@damage 2d6} fire damage at the start of each of its turns, unless it uses an action to stop the flames.",
+          "{@b Sea.} When you deal your Storm Aura effect damage, you can choose another creature within 30 feet of the original target, the new target makes the same Dexterity saving throw as the original.",
+          "{@b Tundra.} When a creature fails the saving throw against your Storm Aura effect, it takes {@damage 2d6} Cold damage and its speed becomes 0 until the end of its next turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Shielding Aura", "source": "AliFosche", "className": "Barbarian", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["You gain immunity instead of resistance to the damage of your Storm Soul. Moreover, each creature of your choice within a 15-foot emanation from you gains the benefits of your Storm Soul feature."]
+    },
+    {
+      "name": "Swordplay", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Swords", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Your mastery with blades rivals that in entertainment. You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Battle Training.} You gain proficiency with Martial weapons and training with Medium armor. In addition, you can use a Simple or Martial weapon as a Spellcasting Focus to cast spells from your Bard spell list.",
+          "{@b Combat Mastery.} Your training with weapons allows you to use the Mastery properties of two kinds of Simple or Martial weapons. Whenever you finish a Long Rest, you can practice weapon drills and change one of those weapon choices."
+        ]}
+      ]
+    },
+    {
+      "name": "Fighting Style", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Swords", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You have honed your martial prowess and gain a Fighting Style feat of your choice. {@feat Two-Weapon Fighting|xphb} is recommended. Whenever you gain a Bard level, you can replace the feat you chose with a different Fighting Style feat."]
+    },
+    {
+      "name": "Blade Flourish", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Swords", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Once every turn, when you take the Attack action and hit a creature, you can spend a use of your Bardic Inspiration to use one of the following Blade Flourish.",
+        {"type": "list", "items": [
+          "{@b Defensive Flourish.} You deal extra damage equal to one roll of your Bardic Inspiration die. In addition, you add the number rolled on the Bardic Inspiration die to your AC until the start of your next turn.",
+          "{@b Mobile Flourish.} You deal extra damage equal to one roll of your Bardic Inspiration die. In addition, you can push the target horizontally up to 5 feet plus a number of feet equal to the number rolled on the Bardic Inspiration die.",
+          "{@b Slashing Flourish.} You deal extra damage equal to one roll of your Bardic Inspiration die. In addition, each creature of your choice within 10 feet of the original target takes Slashing damage equal to the number rolled on the Bardic Inspiration die."
+        ]}
+      ]
+    },
+    {
+      "name": "Extra Attack", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Swords", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["You can attack twice instead of once whenever you take the Attack action on your turn."]
+    },
+    {
+      "name": "Graceful Riposte", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Swords", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["When a creature hits you with an attack roll, you can take a Reaction to gain a bonus to your AC against that attack, potentially causing it to miss. The bonus equals your Charisma modifier (minimum of +1). If the attack misses, you can make one attack with a weapon against the attacker as part of this Reaction if the attacker is within your weapon's range."]
+    },
+    {
+      "name": "Psychic Blades", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Whispers", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Your mastery of psychic magic gives you the following benefits.",
+        {"type": "list", "items": [
+          "{@b Psychic Blade.} You always have the {@spell Shadow Blade|xge} spell prepared.",
+          "{@b Mind Breaker.} When you hit with a weapon attack or deal Psychic damage you can expend one use of your Bardic Inspiration to deal extra Psychic damage equal to three rolls of your Bardic Inspiration die."
+        ]}
+      ]
+    },
+    {
+      "name": "Words of Terror", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Whispers", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["If you speak for 1 minute to a creature with an Intelligence ability score of at least 6, you can attempt to seed paranoia in its mind. At the end of the conversation, the target must succeed on a Wisdom saving throw against your spell save DC or be {@condition frightened|xphb} by you. The target is frightened in this way for 1 hour, until it or one of its allies are harmed. If the target succeeds on its saving throw, the target has no hint that you tried to frighten it. Once you use this feature, you can't use it again until you finish a Long Rest, unless you spend a level 2+ spell slot (no action required) to restore the use of it."]
+    },
+    {
+      "name": "Mantle of Whispers", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Whispers", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "When a Medium or Small creature within 30 feet of you reaches 0 hit points, you steal its shadow. You can take a Bonus Action to spend the shadow and gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Dark Resilience.} You gain Temporary Hit Points equal to your Bard level.",
+          "{@b Psychic Whispers.} For 1 hour, you take the creature's appearance and learn general details on the creature's background and personal life."
+        ]},
+        "You can use this feature a number of times equal to your Charisma modifier (minimum of once) and regain all expended uses when you finish a Long Rest."
+      ]
+    },
+    {
+      "name": "Mischievous Afterimage", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Whispers", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["Immediately you deal damage with your Psychic Blades feature, you can teleport 15 feet in an unoccupied space you can see."]
+    },
+    {
+      "name": "Shadow Lore", "source": "AliFosche", "className": "Bard", "classSource": "XPHB", "subclassShortName": "Whispers", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["As a Magic Action, you whisper in the mind of a creature within 30 feet of you. It must make a Wisdom saving throw against your spell DC. On a failed save, your whispers sound like the target's most dark secrets and fears. It is {@condition charmed|xphb} by you and obeys your commands for 8 hours or until you or your allies harm it. The target won't risk its life for you, but can grant you favors and gifts. When the effect ends, it has no understanding of this fear. On a successful save, your whisper sounds like unintelligible mumbling and has no effect. Once you use this feature, you can't use it again until you finish a Long Rest."]
+    },
+    {
+      "name": "Forge Domain Spells", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Forge", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Cleric level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Cleric Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Heat Metal|xphb}, {@spell Identify|xphb}, {@spell Locate Object|xphb}, {@spell Searing Smite|xphb}"],
+          ["5", "{@spell Conjure Barrage (TAF)|AliFosche}, {@spell Protection from Energy|xphb}"],
+          ["7", "{@spell Fabricate|xphb}, {@spell Wall of Fire|xphb}"],
+          ["9", "{@spell Animate Objects|xphb}, {@spell Creation|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Master of the Hammer", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Forge", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You learnt to use a hammer in the temples of the forge. You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Magical Smith.} You gain proficiency with {@item Smith's Tools|xphb}. If you're already proficient in this tool, you gain proficiency with another type of Artisan's Tools of your choice. When you cast a Cleric spell, you can use your Smith's Tools or a weapon you are proficient with as your Spellcasting Focus.",
+          "{@b Forge Blessing.} At the end of a Long Rest, you can touch a suit of armor or a weapon and imbue it with magic. Until the end of your next Long Rest, the object grants a +1 bonus to AC if it's armor or a +1 bonus to attack and damage rolls if it's a weapon. This bonus increases to +2 at Cleric level 9 and to +3 at level 13."
+        ]}
+      ]
+    },
+    {
+      "name": "Blazing Shield", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Forge", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["As a Magic Action, you can spend one use of your Channel Divinity to choose allies within 30 feet of you and divide Temporary Hit Points among them equal to {@dice 2d6} plus your Cleric level. While an ally has those Temporary Hit Points, a creature that hits it with a melee attack takes Fire damage equal to your Wisdom modifier."]
+    },
+    {
+      "name": "Soul of the Forge", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Forge", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "Your mastery of the forge grants you special abilities.",
+        {"type": "list", "items": [
+          "{@b Fireproof.} You gain resistance to Fire damage.",
+          "{@b Armor Mastery.} While wearing medium or heavy armor, you gain a +1 bonus to AC."
+        ]}
+      ]
+    },
+    {
+      "name": "Saint of Forge", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Forge", "subclassSource": "AliFosche", "level": 17,
+      "entries": [
+        "Your blessed affinity with fire and metal becomes more powerful.",
+        {"type": "list", "items": [
+          "{@b Fireproof.} You gain immunity to Fire damage.",
+          "{@b Armor Mastery.} While wearing medium or heavy armor, you have resistance to Bludgeoning, Piercing and Slashing damage."
+        ]}
+      ]
+    },
+    {
+      "name": "Nature Domain Spells", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Nature", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Cleric level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Cleric Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Absorb Elements|xge}, {@spell Beast Sense|xphb}, {@spell Speak with Animals|xphb}, {@spell Spike Growth|xphb}, {@spell Thorn Whip|xphb}"],
+          ["5", "{@spell Plant Growth|xphb}, {@spell Speak with Plants|xphb}"],
+          ["7", "{@spell Grasping Vine|xphb}, {@spell Polymorph|xphb}"],
+          ["9", "{@spell Conjure Elemental|xphb}, {@spell Tree Stride|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Acolyte of Nature", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Nature", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You know {@language Primordial|xphb} and gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Nature Teachings.} You also gain proficiency in one of the following skills of your choice: {@skill Animal Handling|xphb}, {@skill Nature|xphb}, or {@skill Survival|xphb}.",
+          "{@b Primal Warrior.} When you cast the {@spell Thorn Whip|xphb} cantrip, you can change its damage type to one of the following damage types: Cold, Fire, Lightning or Thunder."
+        ]}
+      ]
+    },
+    {
+      "name": "Elemental Surge", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Nature", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "As a Magic action, you can expend a use of your Channel Divinity to manifest elemental energy around you in a 15-foot Emanation. When you use this feature, choose one of the following benefits that lasts for 1 minute or until you are Incapacitated.",
+        {"type": "list", "items": [
+          "{@b Air.} Whenever a creature of your choice starts its turn within the Emanation, its Speed increases by 10 feet and has Half Cover until the start of its next turn.",
+          "{@b Earth.} When you activate this feature, each creature of your choice within the Emanation gains Temporary Hit Points equal to {@dice 2d6} plus your Wisdom modifier. In addition, the ground in the Emanation is Difficult Terrain for your enemies.",
+          "{@b Fire.} Whenever a creature enters the Emanation for the first time on a turn or starts its turn there, you can force it to make a Dexterity saving throw. On a failed save, it takes {@damage 2d6} Fire damage.",
+          "{@b Water.} Whenever a creature enters the Emanation for the first time on a turn or starts its turn there, you can force it to make a Strength saving throw. On a failed save, it takes {@damage 1d6} Bludgeoning damage and is knocked {@condition prone|xphb}."
+        ]}
+      ]
+    },
+    {
+      "name": "Nature Guardian", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Nature", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["You learnt to fight like a raging elemental. You can cast the {@spell Thorn Whip|xphb} cantrip as a Bonus Action. You can use this feature a number of times equal to your Wisdom modifier (minimum of once) and regain all expended uses when you finish a Long Rest."]
+    },
+    {
+      "name": "Elemental Sovereign", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Nature", "subclassSource": "AliFosche", "level": 17,
+      "entries": [
+        "You become an avatar of primordial forces. You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Planar Attunement.} When you finish a Long Rest you gain immunity to one of the following damage types: Acid, Cold, Lightning, Fire or Thunder.",
+          "{@b Dual Surge.} When you use your Elemental Surge Channel Divinity, you can manifest two elements simultaneously, granting you both benefits for the duration."
+        ]}
+      ]
+    },
+    {
+      "name": "Tempest Domain Spells", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Tempest", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Cleric level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Cleric Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Fog Cloud|xphb}, {@spell Gust of Wind|xphb}, {@spell Shatter|xphb}, {@spell Thunderous Smite|xphb}"],
+          ["5", "{@spell Call Lightning|xphb}, {@spell Sleet Storm|xphb}"],
+          ["7", "{@spell Control Water|xphb}, {@spell Ice Storm|xphb}"],
+          ["9", "{@spell Cone of Cold|xphb}, {@spell Control Winds|xge}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Wrath of the Storm", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Tempest", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You can thunderously rebuke attackers. When a creature hits you with a melee attack, you can take a Reaction to force the attacker to make a Dexterity saving throw. On a failed save, it takes {@damage 2d8} Cold, Lightning or Thunder damage (your choice), and half as much damage on a successful one. You can use this feature a number of times equal to your Wisdom modifier (minimum of once) and regain all expended uses when you finish a Long Rest."]
+    },
+    {
+      "name": "Destructive Wrath", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Tempest", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You wield the power of the storm with unchecked ferocity. When you deal Cold, Lightning or Thunder damage to a creature, you can spend a use of your Channel Divinity to deal extra damage equal to your Cleric level."]
+    },
+    {
+      "name": "Thunderbolt Strike", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Tempest", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["When you deal Cold, Lightning or Thunder damage to a Large or smaller creature, you can also push it up to 10 feet from you horizontally."]
+    },
+    {
+      "name": "Stormborn", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Tempest", "subclassSource": "AliFosche", "level": 17,
+      "entries": ["You're blessed with the power of the storm and gain a Fly speed equal to your walking speed. In addition, When you finish a Long Rest you gain immunity to one of the following damage types: Cold, Lightning, or Thunder."]
+    },
+    {
+      "name": "Twilight Domain Spells", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Twilight", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Cleric level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Cleric Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Faerie Fire|xphb}, {@spell Moonbeam|xphb}, {@spell Sleep|xphb}, {@spell See Invisibility|xphb}"],
+          ["5", "{@spell Aura of Vitality|xphb}, {@spell Leomund's Tiny Hut|xphb}"],
+          ["7", "{@spell Aura of Life|xphb}, {@spell Greater Invisibility|xphb}"],
+          ["9", "{@spell Circle of Power|xphb}, {@spell Mislead|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Eyes of Night", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Twilight", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["As a Magic Action, you touch a creature and bless it with eyes that see through the deepest gloom. For 1 hour, it gains Darkvision with a range of 120 feet and can see through magical darkness. Once you use this feature, you can't do so again until you finish a Long rest, unless you expend a level 2+ spell slot (no action required) to restore the use of it."]
+    },
+    {
+      "name": "Twilight Sanctuary", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Twilight", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["As a Magic Action, you present your holy symbol and emanate a sphere of twilight. The sphere is a 30-foot radius Emanation filled with dim light. It moves with you, and lasts for 1 minute or until you are incapacitated. Whenever a creature ends its turn within the area, you can grant that creature temporary hit points equal to {@dice 1d6} plus your Wisdom modifier."]
+    },
+    {
+      "name": "Improved Sanctuary", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Twilight", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "While your Twilight Sanctuary is active, you gain the following additional benefits.",
+        {"type": "list", "items": [
+          "{@b Steps of Night.} You gain Fly speed equal to your Speed.",
+          "{@b Moon Blessing.} When a creature ends its turn within the area, you can end one effect causing it to be {@condition charmed|xphb} or {@condition frightened|xphb}, instead of granting temporary hit points."
+        ]}
+      ]
+    },
+    {
+      "name": "Twilight Shroud", "source": "AliFosche", "className": "Cleric", "classSource": "XPHB", "subclassShortName": "Twilight", "subclassSource": "AliFosche", "level": 17,
+      "entries": ["The twilight that you summon offers a protective embrace. You and your allies have half cover while in the emanation created by your Twilight Sanctuary."]
+    },
+    {
+      "name": "Circle of Dreams Spells", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Dreams", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Druid level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Druid Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Prayer of Healing|xphb}, {@spell Sleep|xphb}"],
+          ["5", "{@spell Leomund's Tiny Hut|xphb}"],
+          ["7", "{@spell Dimension Door|xphb}"],
+          ["9", "{@spell Dream|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Balm of the Summer Court", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Dreams", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You channel the blessings of the Summer Court to heal wounds. You have a pool of d6s to fuel this healing. The number of dice in the pool equals 1 plus your Druid level. As a Bonus Action, you can heal a creature you can see within 30 feet of yourself, expending dice from the pool. The maximum number of dice you can expend at once equals your Wisdom modifier (minimum of one die). Roll the die you expend and restore a number of Hit Points equal to the roll's total. Your pool regains all expended dice when you finish a Long rest."]
+    },
+    {
+      "name": "Hidden Paths", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Dreams", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["When you use your Balm of the Summer Court, you or the creature you healed can teleport up to 30 feet to an unoccupied space you can see as part of that same Bonus Action."]
+    },
+    {
+      "name": "Feywild Resurgence", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Dreams", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["You can take a Bonus Action to expend one use of your Wild Shape and regain expended dice for Balm of the Summer Court equal to your Wisdom modifier (minimum of one)."]
+    },
+    {
+      "name": "Walker in Dreams", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Dreams", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["Fey magic grants you the ability to travel mentally and physically through dreamlands. When you finish a Long or Short rest, you can cast one of the following spells, without expending a spell slot or requiring material components: {@spell Dream|xphb}, {@spell Scrying|xphb}, or {@spell Word of Recall|xphb}. Once you use this feature, you can't use it again until you finish a Long or Short rest."]
+    },
+    {
+      "name": "Speech of the Woods", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Shepherd", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain the ability to converse with beasts and many fey. You know {@language Sylvan|xphb} and have the {@spell Speak with Animals|xphb} spells prepared. You can cast Speak with Animals without expending a spell slot a number of times equal to your Wisdom modifier (minimum of once), you regain all expended uses when you finish a Long Rest."]
+    },
+    {
+      "name": "Spirit Totem", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Shepherd", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "As a Bonus Action, you can expend a use of your Wild Shape to summon an incorporeal spirit in a point you can see within 60 feet of you. The spirit manifests as a 15-foot Emanation centered on that point. As a Bonus Action, you can move the spirit up to 30 feet to a point you can see. It persists for 1 minute or ends early if you're incapacitated or use this feature again. When you summon the spirit, choose one of the following effects:",
+        {"type": "list", "items": [
+          "{@b Bear Spirit.} Choose one of the following damage types: Acid, Cold, Fire, Lightning, Poison. While within the area, your allies gain resistance to the chosen damage.",
+          "{@b Hawk Spirit.} When a creature makes an attack against a target in the area, you can take a Reaction to grant advantage to the attack roll. If the attack hits, it deals an extra {@damage 1d8} Force damage.",
+          "{@b Unicorn Spirit.} When you cast a spell using a spell slot that restores hit points, each creature of your choice in the area regains {@dice 1d8} hit points."
+        ]}
+      ]
+    },
+    {
+      "name": "Mighty Summoner", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Shepherd", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "You always have the {@spell Summon Beast|xphb} and {@spell Summon Fey|xphb} spells prepared. Whenever you cast these spells, the summoned creature gains the following benefits.",
+        {"type": "list", "items": [
+          "{@b Totem Resilience.} The creature gains Temporary Hit Points equal to your Druid level.",
+          "{@b Spirits Vengeance.} Whenever the creature hits with an attack roll, it deals extra damage equal to your Wisdom modifier (minimum of +1)."
+        ]}
+      ]
+    },
+    {
+      "name": "Guardian Spirit", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Shepherd", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["Your Spirit Totem safeguards the beasts and fey that you call forth with your magic. When a Beast or Fey that you summoned with a spell ends its turn in your Spirit Totem aura, it regains a number of hit points equal to your Druid level."]
+    },
+    {
+      "name": "Faithful Summons", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Shepherd", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["The spirits of nature protect you in the moment of danger. If you are reduced to 0 Hit Points, you can immediately cast {@spell Summon Fey|xphb} as if cast with a level 9 spell slot. This summoning requires no Concentration and the spirit lasts for its full duration or until dismissed (no action required). The spirit acts to protect you and attack your foes. Once you use this feature, you can't use it again until you finish a Long Rest."]
+    },
+    {
+      "name": "Circle of Spores Spells", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Spores", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Druid level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Druid Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Blindness/Deafness|xphb}, {@spell Sleep|xphb}, {@spell Toll the Dead|xge}"],
+          ["5", "{@spell Animate Dead (TAF)|AliFosche}"],
+          ["7", "{@spell Confusion|xphb}"],
+          ["9", "{@spell Cloudkill|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Halo of Spores", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Spores", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You are surrounded by a 10-foot Emanation of necrotic spores that are harmless until you unleash them. When a creature you can see moves into the Emanation or starts its turn there, you can take a Reaction to deal {@damage 1d6} Acid, Necrotic, Poison damage to that creature. The damage increases to {@damage 1d8} at level 6, {@damage 1d10} at level 10, and {@damage 1d12} at level 14."]
+    },
+    {
+      "name": "Symbiotic Entity", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Spores", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You gain the ability to magically empower your spores. As an Action, you can expend a use of your Wild Shape to gain the following benefits for 10 minutes or until you have the Incapacitated condition.",
+        {"type": "list", "items": [
+          "You gain temporary hit points equal to two times your Druid level.",
+          "The radius of the Emanation of your Halo of Spores is increased to 15 feet.",
+          "Whenever the Emanation of Halo of Spores enters the space of a creature you can see and whenever a creature you can see enters the Emanation or ends its turn there, you can force that creature to make a Constitution saving throw. The creature takes your Halo of Spores damage on a failed save or half as much damage on a successful one. A creature makes this save only once per turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Life Siphon", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Spores", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["Your spores rapidly break down organic matter to nourish your allies. When a creature takes damage from your Halo of Spores, you can choose one creature within your Emanation. That creature gains Temporary Hit Points equal to the damage dealt plus your Wisdom modifier."]
+    },
+    {
+      "name": "Displacing Spores", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Spores", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["Your spores can hide your allies and protect them from attacks. While your Symbiotic Entity is active, every creature of your choice within the Emanation has half cover."]
+    },
+    {
+      "name": "Fungal Body", "source": "AliFosche", "className": "Druid", "classSource": "XPHB", "subclassShortName": "Spores", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["The fungal spores in your body alter you: you can't be Blinded, Frightened, or Poisoned, and have resistance to Necrotic and Poison damage. In addition, any critical hit against you becomes a normal hit, unless you're incapacitated."]
+    }    ,
+    {
+      "name": "Elegant Courtier", "source": "AliFosche", "className": "Fighter", "classSource": "XPHB", "subclassShortName": "Samurai", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency in one of the following skills of your choice: {@skill History|xphb}, {@skill Insight|xphb}, or {@skill Performance|xphb}, or {@skill Persuasion|xphb}. In addition, whenever you make a Charisma check, you gain a bonus to the check equal to your Wisdom modifier (minimum of +1)."]
+    },
+    {
+      "name": "Fighting Spirit", "source": "AliFosche", "className": "Fighter", "classSource": "XPHB", "subclassShortName": "Samurai", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["When you take the Attack Action, you can give yourself advantage on every attack you make in this turn and gain a number of temporary hit points equal to your Fighter level. You can use this feature two times and regain all expended uses when you finish a Long Rest. You gain one additional use of this feature when you reach Fighter levels 5, 9, 13 and 17."]
+    },
+    {
+      "name": "Focussed Fighter", "source": "AliFosche", "className": "Fighter", "classSource": "XPHB", "subclassShortName": "Samurai", "subclassSource": "AliFosche", "level": 7,
+      "entries": ["You gain proficiency in Wisdom saving throws. If you already have this proficiency, you instead gain proficiency in Intelligence or Charisma saving throws (your choice)."]
+    },
+    {
+      "name": "Rapid Strike", "source": "AliFosche", "className": "Fighter", "classSource": "XPHB", "subclassShortName": "Samurai", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["Once every turn, as part of the Attack Action, when you make an attack with advantage, you can forgo the advantage to make an additional weapon attack as part of the same action."]
+    },
+    {
+      "name": "Tireless Spirit", "source": "AliFosche", "className": "Fighter", "classSource": "XPHB", "subclassShortName": "Samurai", "subclassSource": "AliFosche", "level": 15,
+      "entries": ["When you roll initiative you regain one expended use of Fighting Spirit."]
+    },
+    {
+      "name": "Strength Before Death", "source": "AliFosche", "className": "Fighter", "classSource": "XPHB", "subclassShortName": "Samurai", "subclassSource": "AliFosche", "level": 18,
+      "entries": ["When you drop to 0 hit points, you can use your reaction to delay falling unconscious and immediately take an extra turn. Taking damage causes death saves failure and can kill you. At the end of this turn, you fall unconscious if you have 0 hit points. Once you use this feature, you can't use it again until you finish a Long Rest."]
+    },
+    {
+      "name": "Bonus Proficiencies", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Drunken Master", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency with {@item Brewer's Supplies|xphb} and one of the following skills of your choice: {@skill Acrobatics|xphb}, {@skill Performance|xphb}, {@skill Persuasion|xphb}."]
+    },
+    {
+      "name": "Drunken Technique", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Drunken Master", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Your fighting style mimics the unpredictable swaying of a drunkard. Whenever you use Flurry of Blows, your Speed increases by 10 feet and your movement doesn't provoke Opportunity Attacks until the end of your turn."]
+    },
+    {
+      "name": "Mystic Brew", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Drunken Master", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "You have learned to imbue your drinks with magic. When you finish a Short or Long Rest while holding Brewer's Supplies, you can magically produce one of the beverages described below. As a Magic Action you can drink the beverage and gain its effect for 1 hour. A beverage remains magical until the end of your next Short or Long Rest.",
+        {"type": "list", "items": [
+          "{@b Cinnamon Dragon.} You can take a Magic action to exhale flame. Each creature in a 30-foot Cone must make a Dexterity saving throw taking Fire damage equal to three rolls of your Martial Arts die on a failed save or half as much on a successful one.",
+          "{@b Heavenly Spirit.} You gain Resistance to Necrotic and Radiant damage.",
+          "{@b Refreshing Dip.} Whenever you regain Hit Points, you regain additional Hit Points equal to a roll of your Martial Arts die."
+        ]}
+      ]
+    },
+    {
+      "name": "Master Brewer", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Drunken Master", "subclassSource": "AliFosche", "level": 11,
+      "entries": [
+        "The following beverages are added to your Mystic Brew options.",
+        {"type": "list", "items": [
+          "{@b Blue Lightning.} Whenever you take a Reaction that isn't making an Opportunity Attack or casting a spell, you can make one Unarmed Strike as part of that Reaction.",
+          "{@b Drunkard's Luck.} Once every turn, when you fail a d20 Test, you can take a Reaction to reroll the test with Advantage and must use the new roll."
+        ]}
+      ]
+    },
+    {
+      "name": "Intoxicated Frenzy", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Drunken Master", "subclassSource": "AliFosche", "level": 17,
+      "entries": ["You gain the ability to make an overwhelming number of attacks against a group of enemies. When you use your Flurry of Blows, you can make up to three additional Unarmed strike attacks with it (up to a total of six Flurry of Blows attacks), provided that each Flurry of Blows attack targets a different creature this turn."]
+    },
+    {
+      "name": "Kensei Weapon", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Kensei", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Choose one melee and one ranged weapon to be your kensei weapons. They can be any weapon that lacks the heavy and special properties, or a Longbow. You are proficient in them, can use their weapon masteries and are monk weapons for you. When you reach Monk levels 6, 11, and 17 you choose another weapon to be a kensei weapon."]
+    },
+    {
+      "name": "Path of the Kensei", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Kensei", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You gain proficiency in {@item Calligrapher's Supplies|xphb} or {@item Painter's Supplies|xphb}. In addition, once every turn, you can gain one of the following benefits:",
+        {"type": "list", "items": [
+          "{@b Agile Parry.} While you're holding a melee kensei weapon and are not incapacitated, you gain a +2 bonus to AC.",
+          "{@b Kensei's Shot.} When you hit with a ranged kensei weapon as part of the Attack Action, you can deal extra damage equal to one roll of your Martial Arts die."
+        ]}
+      ]
+    },
+    {
+      "name": "One with the Blade", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Kensei", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "You extend your power into your kensei weapons, granting you the following benefits.",
+        {"type": "list", "items": [
+          "{@b Kensei Blow.} You can make an attack with a kensei weapon as a Bonus Action.",
+          "{@b Deft Strike.} Once every turn, when you hit a target with a kensei weapon, you can spend 1 Focus Point to deal extra damage equal to a roll of your Martial Arts die."
+        ]}
+      ]
+    },
+    {
+      "name": "Sharpen the Blade", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Kensei", "subclassSource": "AliFosche", "level": 11,
+      "entries": ["At the start of your turn, you can expend up to 3 Focus Points to empower one kensei weapon you touch. That weapon gains a bonus to attack and damage rolls equal the number of discipline points you spent, unless it already has a higher bonus. This bonus lasts for 10 minutes or until you use this feature again."]
+    },
+    {
+      "name": "Kensei Master", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Kensei", "subclassSource": "AliFosche", "level": 17,
+      "entries": [
+        "At the peak of your fighting prowess, you gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Kensei Flurry.} You can expend 1 Focus Point to make two attacks with a Kensei Weapon as a Bonus Action.",
+          "{@b Unerring Accuracy.} Your mastery of weapons grants you extraordinary accuracy. If you miss with an attack roll using a monk weapon on your turn, you can reroll it. You can use this feature only once on each of your turns."
+        ]}
+      ]
+    },
+    {
+      "name": "Radiant Awakening", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Sun Soul", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "At the start of your turn, you can spend 1 discipline point to wreathe yourself in radiant energy for 10 minutes. For the duration you gain the following benefits.",
+        {"type": "list", "items": [
+          "Once every turn, when you hit with an attack, you can deal extra radiant damage equal to one roll of your Martial Arts die.",
+          "Once every turn, you can replace an Unarmed Strike attack to make a ranged attack using Dexterity against a creature within 60 feet of you. If the attack hits, it deals radiant damage equal to one roll of your Martial Arts die plus your Dexterity modifier."
+        ]}
+      ]
+    },
+    {
+      "name": "Searing Arc Strike", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Sun Soul", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["As a bonus action, you can spend 1 Focus Point to emit a 15-foot cone of light from your hand. Each creature in the area must make a Constitution saving throw. On a failed save it takes radiant damage equal to two rolls of your Martial Arts die and is {@condition blinded|xphb} until the end of its next turn. On a successful save it only takes half that damage."]
+    },
+    {
+      "name": "Searing Sunburst", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Sun Soul", "subclassSource": "AliFosche", "level": 11,
+      "entries": ["As a Magic Action, you hurl a bolt of light at a point you can see within 60 feet of you. Each creature in that 20-foot radius sphere centered on that point must succeed on a Dexterity saving throw. On a failed save, they take Radiant damage equal to two rolls of your Martial Arts die, or half as much on a successful one. You can spend up to 3 Focus Points, to increase the damage by one roll of your Martial Arts die for each Focus Point you spend."]
+    },
+    {
+      "name": "Sun Avatar", "source": "AliFosche", "className": "Monk", "classSource": "XPHB", "subclassShortName": "Sun Soul", "subclassSource": "AliFosche", "level": 17,
+      "entries": [
+        "While your Radiant Awakening is active, you instead gain the following benefits.",
+        {"type": "list", "items": [
+          "You gain Fly speed equal to your Speed.",
+          "Each attack you make as part of the Attack Action deals extra radiant damage equal to one roll of your Martial Arts die.",
+          "Each time you make an Unarmed Strike, you can instead make an attack using Dexterity against a creature within 60 feet of you. If the attack hits, the target suffers Radiant damage equal to one roll of your Martial Arts die plus your Dexterity modifier."
+        ]}
+      ]
+    },
+    {
+      "name": "Oath of Conquest Spells", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Conquest", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Paladin level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Paladin Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Armor of Agathys|xphb}, {@spell Command|xphb}"],
+          ["5", "{@spell Spiritual Weapon|xphb}, {@spell Suggestion|xphb}"],
+          ["9", "{@spell Dispel Magic|xphb}, {@spell Fear|xphb}"],
+          ["13", "{@spell Death Ward|xphb}, {@spell Doomtide|FRHoF}"],
+          ["17", "{@spell Hold Monster|xphb}, {@spell Yolande's Regal Presence|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Conquering Presence", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Conquest", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Immediately after you cast {@spell Divine Smite|xphb}, you can expend one use of your Channel Divinity to force each creature of your choice in a 30-foot Emanation to make a Wisdom saving throw. On a failed save, the creature is {@condition frightened|xphb} for 1 minute. At the end of each of its turns, a Frightened creature repeats the save, ending the effect on itself on a success."]
+    },
+    {
+      "name": "Aura of Conquest", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Conquest", "subclassSource": "AliFosche", "level": 7,
+      "entries": [
+        "You constantly emanate a menacing aura. When a {@condition frightened|xphb} creature enters your Aura of Protection or ends its turn there, you can cause the following effects.",
+        {"type": "list", "items": [
+          "{@b Harm.} The target takes Psychic damage equal to your Charisma modifier.",
+          "{@b Paralyze.} The target's speed is 0 while within your Aura of Protection."
+        ]}
+      ]
+    },
+    {
+      "name": "Scornful Rebuke", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Conquest", "subclassSource": "AliFosche", "level": 15,
+      "entries": ["When a creature within 30 feet hits you with an attack, you can take a Reaction to force the attacker to make a Wisdom saving throw. On a failed save the target takes {@damage 3d8} Psychic damage and is knocked {@condition prone|xphb}. On a successful save it only takes half that damage. You can use this feature a number of times equal to your Charisma modifier (minimum of once), and you regain all expended uses when you finish a Long Rest."]
+    },
+    {
+      "name": "Invincible Conqueror", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Conquest", "subclassSource": "AliFosche", "level": 20,
+      "entries": [
+        "As a Bonus Action, you gain the benefits below for 10 minutes or until you end them (no action required). Once you use this feature, you can't use it again until you finish a Long Rest, unless you spend a level 5 spell slot (no action required) to restore the use of it.",
+        {"type": "list", "items": [
+          "{@b Conqueror's Resilience.} You have Resistance to every damage type.",
+          "{@b Tyrant's Might.} Your attacks deal {@damage 1d8} extra Psychic damage."
+        ]}
+      ]
+    },
+    {
+      "name": "Oath of Redemption Spells", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Redemption", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Paladin level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Paladin Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Sanctuary|xphb}, {@spell Sleep|xphb}"],
+          ["5", "{@spell Calm Emotions|xphb}, {@spell Prayer of Healing|xphb}"],
+          ["9", "{@spell Counterspell|xphb}, {@spell Hypnotic Pattern|xphb}"],
+          ["13", "{@spell Aura of Life|xphb}, {@spell Otiluke's Resilient Sphere|xphb}"],
+          ["17", "{@spell Hold Monster|xphb}, {@spell Wall of Force|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Rebuke Violence", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Redemption", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Immediately after a creature within 30 feet of you deals damage to one of your allies, you can take a Reaction to force the attacker to make a Wisdom saving throw. On a failed save, the attacker takes Radiant damage equal to the damage it just dealt. On a successful save, it takes half as much damage."]
+    },
+    {
+      "name": "Aura of the Guardian", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Redemption", "subclassSource": "AliFosche", "level": 7,
+      "entries": ["When a creature within your Aura of Protection takes damage, you can take a Reaction to magically take all the damage instead. Any other effect of the attack is not transferred and this damage can't be reduced in any way."]
+    },
+    {
+      "name": "Protective Spirit", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Redemption", "subclassSource": "AliFosche", "level": 15,
+      "entries": ["A holy presence mends your wounds in battle. At the start of your turn, you regain Hit Points equal to {@dice 1d8} plus your Charisma modifier if you are Bloodied and have at least 1 Hit Point."]
+    },
+    {
+      "name": "Emissary of Redemption", "source": "AliFosche", "className": "Paladin", "classSource": "XPHB", "subclassShortName": "Redemption", "subclassSource": "AliFosche", "level": 20,
+      "entries": [
+        "As a Bonus Action, you gain the benefits below for 10 minutes or until you attack or deal damage. Once you use this feature, you can't use it again until you finish a Long Rest, unless you spend a level 5 spell slot (no action required) to restore the use of it.",
+        {"type": "list", "items": [
+          "{@b Saint Mantle.} You have Resistance to every damage type.",
+          "{@b Holy Rebuke.} When a creature hits you with an attack, it takes Radiant damage equal to half the damage dealt."
+        ]}
+      ]
+    },
+    {
+      "name": "Drakewarden Spells", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Drakewarden", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Ranger level specified in the following table, you thereafter always have the listed spells always prepared.",
+        {"type": "table", "colLabels": ["Ranger Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Feather Fall|xphb}"],
+          ["5", "{@spell Dragon's Breath|xge}"],
+          ["9", "{@spell Fear|xphb}"],
+          ["13", "{@spell Hallucinatory Terrain|xphb}"],
+          ["17", "{@spell Summon Dragon|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Draconic Gift", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Drakewarden", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Your bond with dragons empowers your presence. You gain the following benefits:",
+        {"type": "list", "items": [
+          "{@b Dragon Presence.} You learn the {@spell Thaumaturgy|xphb} cantrip, it is a Ranger spell for you.",
+          "{@b Dragon Tongue.} You know {@language Draconic|xphb} or one other language of your choice."
+        ]}
+      ]
+    },
+    {
+      "name": "Drake Companion", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Drakewarden", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You magically summon a drake, which draws strength from your bond with dragons. You choose the drake appearance, choosing one appropriate to its stat block. The drake is friendly to you and your allies and obeys your commands. It vanishes if you die.",
+        "{@b The Drake in Combat.} In combat, the drake acts during your turn. It can move and take Reactions, but the only action it takes is the Dodge action unless you take a Bonus Action to command it to take an action in its stat block or some other action. If you have the Incapacitated condition, the drake acts on its own and isn't limited to the Dodge action.",
+        "{@b Restoring the Drake.} If the drake has died, you can take a Magic action to touch it and expend a spell slot. The drake returns to life after 1 minute with all its Hit Points restored."
+      ]
+    },
+    {
+      "name": "Bond of Fang and Scale", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Drakewarden", "subclassSource": "AliFosche", "level": 7,
+      "entries": [
+        "The bond you share with your drake intensifies, you gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Drake Mount.} The drake grows to Medium size. You can mount it if your size is Medium or smaller. While you are riding your drake, it can't use its Fly speed.",
+          "{@b Fang Burst.} The drake attacks deal {@damage 1d6} extra damage of its Dragon Essence's type.",
+          "{@b Shared Resistance.} You are resistant to the damage of the drake's Dragon Essence."
+        ]}
+      ]
+    },
+    {
+      "name": "Drake's Breath", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Drakewarden", "subclassSource": "AliFosche", "level": 11,
+      "entries": ["When you take the attack action, you can forgo one attack to exhale a 30-foot cone energy breath or cause your drake to exhale it. Choose Acid, Cold, Fire, Lightning or Poison damage. Each creature in the cone must make a Dexterity saving throw against your spell save DC, taking {@damage 8d6} damage on a failed save, or half as much on a successful one. Once you use this feature, you can't do so again until you finish a Long rest, unless you expend a spell slot of level 3+ to restore the use of it."]
+    },
+    {
+      "name": "Perfected Bond", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Drakewarden", "subclassSource": "AliFosche", "level": 15,
+      "entries": [
+        "While your drake is summoned, you and the drake gain the following benefits:",
+        {"type": "list", "items": [
+          "{@b Empowered Bite.} The drake's Bite attack deals an extra {@damage 2d6} damage instead of {@damage 1d6}.",
+          "{@b Large Drake.} The drake grows to Large size and can use its fly while mounted.",
+          "{@b Reflexive Resistance.} When you or the drake take damage while you're within 30 feet of each other, you can take a Reaction to give yourself or the drake resistance to that damage. You can do so a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Horizon Walker Spells", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Horizon Walker", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Ranger level specified in the following table, you thereafter always have the listed spells always prepared.",
+        {"type": "table", "colLabels": ["Ranger Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Protection from Evil and Good|xphb}"],
+          ["5", "{@spell Misty Step|xphb}"],
+          ["9", "{@spell Haste|xphb}"],
+          ["13", "{@spell Gate Seal|SatO}"],
+          ["17", "{@spell Teleportation Circle|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Planar Perception", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Horizon Walker", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You gain the ability to magically sense the presence of planar anomalies. As a Magic Action you gain one of the following features.",
+        {"type": "list", "items": [
+          "{@b Traveler.} You know the location of each aberration, celestial, elemental, fey, or fiend within 60 feet of you.",
+          "{@b Portal.} You detect the distance and direction to the closest portal within 1 mile of you."
+        ]},
+        "You can use this feature a number of times equal to your Wisdom modifier (minimum of once) and regain all expended uses when you finish a Long rest."
+      ]
+    },
+    {
+      "name": "Planar Warrior", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Horizon Walker", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You draw on the energy of the multiverse to empower your attacks. Once every turn, when you hit with a weapon, you can change all the attack's damage to force and deal {@damage 1d6} extra damage to the target. This extra damage increases to {@damage 1d8} when you reach Ranger level 11."]
+    },
+    {
+      "name": "Distant Strikes", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Horizon Walker", "subclassSource": "AliFosche", "level": 7,
+      "entries": ["You gain the ability to pass between the planes in a blink of an eye. When you take the Attack Action, you can teleport up to 10 feet before or after each attack to an unoccupied space you can see. Also, if you attack two different creatures during the Attack Action, you can make one additional attack as part of the same action."]
+    },
+    {
+      "name": "Ethereal Step", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Horizon Walker", "subclassSource": "AliFosche", "level": 11,
+      "entries": [
+        "As a Bonus Action, you briefly step through the planes. Until the start of your next turn, you have a Fly speed equal to your Speed and have resistance to all damage except Force damage. You can also move through creatures and objects as if they were difficult terrain, but you take {@damage 1d10} Force damage if you end your turn inside a creature or an object.",
+        "You can use this feature a number of times equal to your Wisdom modifier (minimum of once) and regain all expended uses of this feature when you finish a Long rest."
+      ]
+    },
+    {
+      "name": "Create Portal", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Horizon Walker", "subclassSource": "AliFosche", "level": 15,
+      "entries": ["You can create portals to quickly teleport you and your allies. As a Magic Action you can teleport each willing creature of your choice within 10 feet of you to an unoccupied space within 500 feet of you. Once you use this feature, you can't use it again until you finish a Long rest unless you expend a level 4+ spell slot (no action required) to restore the use of it."]
+    },
+    {
+      "name": "Monster Slayer Spells", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Monster Slayer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Ranger level specified in the following table, you thereafter always have the listed spells always prepared.",
+        {"type": "table", "colLabels": ["Ranger Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Protection from Evil and Good|xphb}"],
+          ["5", "{@spell Zone of Truth|xphb}"],
+          ["9", "{@spell Dispel Magic|xphb}"],
+          ["13", "{@spell Locate Creature|xphb}"],
+          ["17", "{@spell Greater Restoration|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Slayer's Sense", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Monster Slayer", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["As a Bonus Action, you can focus your senses to detect the unnatural. For the next 10 minutes or until you have the Incapacitated condition, you know the location of any Aberration, Fey, Fiend, or Undead within 60 feet of yourself, and you know its creature type. You can use this feature a number of times equal to your Wisdom modifier (minimum of once) and regain all expended uses when you finish a Long Rest."]
+    },
+    {
+      "name": "Slayer's Prey", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Monster Slayer", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Once every turn, when you hit the target of your {@spell Hunter's Mark|xphb} with a weapon attack, you can choose one of the following options.",
+        {"type": "list", "items": [
+          "You deal an extra {@damage 1d6} Force damage.",
+          "You reduce the target Speed by 10 feet until the start of your next turn.",
+          "The target has Disadvantage on the next saving throw it makes before the start of your next turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Supernatural Defence", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Monster Slayer", "subclassSource": "AliFosche", "level": 7,
+      "entries": ["You gain extra resilience against your prey's assaults on your mind and body. Whenever the target of your Hunter's Mark forces you to make a saving throw, you can add {@dice 1d6} to the roll."]
+    },
+    {
+      "name": "Esoteric Recall", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Monster Slayer", "subclassSource": "AliFosche", "level": 11,
+      "entries": ["As a Magic Action, you cast the {@spell Legend Lore|xphb} spell without expending a spell slot or needing Material components. You can't use this feature again until you finish a Long Rest."]
+    },
+    {
+      "name": "Magic-User Nemesis", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Monster Slayer", "subclassSource": "AliFosche", "level": 11,
+      "entries": ["You have learned to disrupt the flow of magic and escape attempts just before they materialize. When you see a creature casting a spell or teleporting within 60 feet of you, you can take a Reaction to make one weapon attack against it. If the attack hits, you can force the creature to make a Constitution saving throw. On a failed save, the spell or teleport is wasted. If that spell was cast with a spell slot, the slot isn't expended. In addition, if this attack reduces the target to 0 hit points, the target cannot return to its original plane. Once you use this feature, you can't use it again until you finish a Long Rest, unless you expend a spell slot of level 3+ (no action required) to restore the use of it."]
+    },
+    {
+      "name": "Slayer's Counter", "source": "AliFosche", "className": "Ranger", "classSource": "XPHB", "subclassShortName": "Monster Slayer", "subclassSource": "AliFosche", "level": 15,
+      "entries": ["Your readiness against enemy magic and abilities is absolute. If the target of your Hunter's Mark forces you to make a saving throw, you can take a Reaction to make one weapon attack against it. If the attack hits, your save automatically succeeds."]
+    },
+    {
+      "name": "Insightful Fighting", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Inquisitive", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You can decipher a creature's tactics to counter them. When you deal your Sneak Attack damage to a creature, you gain the following benefits for 10 minutes.",
+        {"type": "list", "items": [
+          "When you deal Sneak Attack damage against the target, you deal {@damage 1d6} extra damage.",
+          "You know whether the target has any resistances or immunities and what they are."
+        ]},
+        "You can use this feature a number of times equal to your Dexterity modifier (minimum of once) and regain all expended uses when you finish a Long Rest."
+      ]
+    },
+    {
+      "name": "Steady Senses", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Inquisitive", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You developed a talent to unravel lies and secrets. You gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Adept Detective.} You gain proficiency in {@skill Insight|xphb} or {@skill Investigation|xphb} checks.",
+          "{@b Supernatural Perception.} You can cast either {@spell Detect Magic|xphb} or {@spell Identify|xphb} without expending a spell slot a number of times equal to your Dexterity modifier (minimum of once) and regain all expended uses when you finish a Long rest."
+        ]}
+      ]
+    },
+    {
+      "name": "Insightful Strikes", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Inquisitive", "subclassSource": "AliFosche", "level": 9,
+      "entries": [
+        "The following effects are added to your Cunning Strike options.",
+        {"type": "list", "items": [
+          "{@b Bleed Out (Cost: 3d6).} For 1 minute, the target takes {@damage 3d4} Necrotic damage at the start of its turn. At the end of each of its turns, it must make a Constitution saving throw, ending the effect on a success.",
+          "{@b Weaken (Costs: 2d6).} The target must succeed on a Dexterity saving throw. On a failed save, it has disadvantage on Strength-based D20 Tests and subtracts {@dice 1d6} from all its damage rolls until the end of its next turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Unerring Eye", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Inquisitive", "subclassSource": "AliFosche", "level": 13,
+      "entries": ["As an action, you gain Truesight with a range of 30 feet for 10 minutes. Once you use this feature, you can't do so again until you finish a Short or Long rest."]
+    },
+    {
+      "name": "Eye for Weakness", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Inquisitive", "subclassSource": "AliFosche", "level": 17,
+      "entries": ["You know how to exploit a creature's weaknesses by carefully studying its tactics. The extra damage dealt by Insightful Fighting increases to {@damage 3d6}."]
+    },
+    {
+      "name": "Master of Intrigue", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Mastermind", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency with the {@item Disguise Kit|xphb} and the {@item Forgery Kit|xphb}. Moreover, you gain proficiency in the {@skill Deception|xphb} skill and can unerringly mimic the voice and accent of a creature that you hear speak for 1 minute. A creature is able to know you're faking with a Wisdom ({@skill Insight|xphb}) check contested by your Charisma ({@skill Deception|xphb})."]
+    },
+    {
+      "name": "Master of Tactics", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Mastermind", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Once every turn, you can use one of the following options:",
+        {"type": "list", "items": [
+          "{@b Pawn's Opening.} Immediately after you deal your Sneak Attack damage, you can take the {@action Help|xphb} action on a creature within 30 feet of you (no action required).",
+          "{@b Knight's Defense.} Immediately after you deal your Sneak Attack damage, a creature of your choice within 30 feet of you can use its reaction to move up to half its speed without provoking opportunity attacks."
+        ]}
+      ]
+    },
+    {
+      "name": "Superior Tactics", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Mastermind", "subclassSource": "AliFosche", "level": 9,
+      "entries": [
+        "The following effects are added to your Cunning Strike options.",
+        {"type": "list", "items": [
+          "{@b Rook's Castling (Cost: 1d6).} You push the target of the attack up to 10 feet horizontally, provided that it is up to one size larger than you.",
+          "{@b Bishop's Check (Cost: 2d6).} The target has disadvantage on the first saving throw it makes before the end of its next turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Misdirection", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Mastermind", "subclassSource": "AliFosche", "level": 13,
+      "entries": [
+        "You've become the perfect schemer. You gain the following benefits:",
+        {"type": "list", "items": [
+          "When a creature reads your mind, you can present false thoughts by succeeding on a Charisma ({@skill Deception|xphb}) check contested by a Wisdom ({@skill Insight|xphb}) check.",
+          "When you use Uncanny Dodge, you can choose a creature within 5 feet of you and force it to take the same amount of damage you take."
+        ]}
+      ]
+    },
+    {
+      "name": "Final Tactic", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Mastermind", "subclassSource": "AliFosche", "level": 17,
+      "entries": [
+        "The following effect is added to your Cunning Strike options.",
+        {"type": "list", "items": [
+          "{@b King's Gambit (6d6).} Both you and the target of your Sneak Attack become vulnerable to the next instance of damage you take before the start of your next turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Skirmisher", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Scout", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You are difficult to pin down. When an enemy ends its turn within 5 feet of you, you can take a Reaction to move up to your Speed without provoking opportunity attacks."]
+    },
+    {
+      "name": "Survivalist", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Scout", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You gain proficiency and expertise in the {@skill Nature|xphb} and {@skill Survival|xphb} skills."]
+    },
+    {
+      "name": "Superior Mobility", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Scout", "subclassSource": "AliFosche", "level": 9,
+      "entries": ["You move fast while surrounded and slash through your foes with every step. Your speed increases by 10 feet. Also, any creature of your choice takes {@damage 1d6} Slashing damage when you enter a space within 5 feet of it. A creature can take this damage only once per turn."]
+    },
+    {
+      "name": "Ambush Master", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Scout", "subclassSource": "AliFosche", "level": 13,
+      "entries": [
+        "The following effects are added to your Cunning Strike options.",
+        {"type": "list", "items": [
+          "{@b Smoke Cloud (Cost: 1d6).} A 10 feet Emanation centered on the target becomes heavily obscured until the end of your next turn.",
+          "{@b Ambush (Costs: 2d6).} Until the start of your next turn, each attack made against the target has advantage."
+        ]}
+      ]
+    },
+    {
+      "name": "Sudden Strike", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Scout", "subclassSource": "AliFosche", "level": 17,
+      "entries": ["You can strike with deadly speed. If you take the Attack Action on your turn, you can make one additional attack as a Bonus Action. This attack can benefit from your Sneak Attack even if you have already used it this turn, but you can't use your Sneak Attack against the same target more than once in a turn."]
+    },
+    {
+      "name": "Fancy Footwork", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Swashbuckler", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You learn how to land a strike and then slip away without reprisal. During your turn, if you make a melee attack against a creature, it can't make opportunity attacks against you until the end of your turn."]
+    },
+    {
+      "name": "Rakish Audacity", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Swashbuckler", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Your confidence propels you into battle. When you roll initiative, you can add your Charisma modifier to the roll. Also, you gain an additional way to use your Sneak Attack. You don't need advantage to use Sneak Attack against a creature if you are within 5 feet of it, no other creatures are within 5 feet of you, and you don't have disadvantage on the attack roll."]
+    },
+    {
+      "name": "Panache", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Swashbuckler", "subclassSource": "AliFosche", "level": 9,
+      "entries": [
+        "Your charm becomes extremely beguiling. As a Bonus Action, you can force a creature within 30 feet to make a Wisdom saving throw (DC equals 8 plus your Dexterity modifier and your Proficiency Bonus). On a failed save the creature suffers one of the following effects.",
+        {"type": "list", "items": [
+          "{@b Awe.} A friendly creature is {@condition charmed|xphb} by you for 10 minutes.",
+          "{@b Provoke.} An hostile creature has disadvantage on all attack rolls against creatures other than you."
+        ]}
+      ]
+    },
+    {
+      "name": "Dashing Strikes", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Swashbuckler", "subclassSource": "AliFosche", "level": 13,
+      "entries": [
+        "The following effects are added to your Cunning Strike options.",
+        {"type": "list", "items": [
+          "{@b Parrying Stance (Cost: 2d6).} You roll {@dice 1d6} and add its result as a bonus to your armor class until the start of your next turn.",
+          "{@b Invigorate (Costs: 2d6).} A creature within 30 feet of you, can add {@dice 1d6} to its D20 tests until the end of its next turn."
+        ]}
+      ]
+    },
+    {
+      "name": "Master Duelist", "source": "AliFosche", "className": "Rogue", "classSource": "XPHB", "subclassShortName": "Swashbuckler", "subclassSource": "AliFosche", "level": 17,
+      "entries": ["Immediately after, you deal your Sneak Attack damage to a creature, you can make an attack with a melee weapon against that creature as part of the same action."]
+    },
+    {
+      "name": "Divine Magic", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Divine", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["The godly magic ensures you always have certain spells ready. Select one of the following Cleric domains: Life, Light, Trickery, or War. The Domain Spells of your chosen domain are Sorcerer spells for you. When you reach a Sorcerer level equal to a Cleric level listed on the Domain Spells table for the domain you have chosen, you thereafter always have the listed spells prepared. For example, if you chose the War Domain for this feature, when you reach Warlock level 3, you would have the {@spell Guiding Bolt|xphb}, {@spell Magic Weapon|xphb}, {@spell Shield of Faith|xphb}, and {@spell Spiritual Weapon|xphb} spells prepared."]
+    },
+    {
+      "name": "Favored by the Gods", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Divine", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Divine power guards your destiny. When you fail a D20 test, you can roll {@dice 1d8} and add the roll to the total, possibly turning the test into a success. You can use this feature a number of times equal to your Charisma modifier (minimum of once) and regain all expended uses when you finish a Long Rest."]
+    },
+    {
+      "name": "Empowered Healing", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Divine", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["The divine energy coursing through you can empower healing spells. When a spell you cast with a spell slot restores Hit Points to a creature, that creature regains additional Hit Points on the turn you cast the spell. The additional Hit Points equal your Charisma modifier."]
+    },
+    {
+      "name": "Otherworldly Wings", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Divine", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["As a Bonus Action, you can cause spectral wings to appear on your back. The wings last for 1 hour or until you dismiss them (no action required). For the duration, you have a Fly Speed of 60 feet. Once you use this feature, you can't use it again until you finish a Long Rest unless you spend 3 Sorcery Points (no action required) to restore your use of it."]
+    },
+    {
+      "name": "Unearthly Recovery", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Divine", "subclassSource": "AliFosche", "level": 18,
+      "entries": ["As a Bonus Action, you summon a pillar of healing light around you. Each Bloodied creature of your choice within 30 feet of you regains {@dice 2d8} plus your Sorcerer level hit points. Once you use this feature, you can't use it again until you finish a Long Rest."]
+    },
+    {
+      "name": "Lunar Embodiment", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Lunar", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Sorcerer level specified in the following table, you thereafter always have the listed spells prepared. Whenever you finish a Long Rest, you can choose what lunar phase manifests its power through your magic: Full Moon, New Moon, or Crescent Moon. While in the chosen phase, you can cast its level 1 spell without expending a spell slot. Once you cast a spell in this way, you can't do so again until you finish a Long Rest.",
+        {"type": "table", "colLabels": ["Sorcerer Level", "Full Moon Spells", "New Moon Spells", "Crescent Moon Spells"], "colStyles": ["col-3 text-center", "col-3", "col-3", "col-3"], "rows": [
+          ["3", "{@spell Lesser Restoration|xphb}, {@spell Sanctuary|xphb}", "{@spell Blindness/Deafness|xphb}, {@spell Dissonant Whispers|xphb}", "{@spell Alter Self|xphb}, {@spell Longstrider|xphb}"],
+          ["5", "{@spell Dispel Magic|xphb}", "{@spell Fear|xphb}", "{@spell Major Image|xphb}"],
+          ["7", "{@spell Divination|xphb}", "{@spell Confusion|xphb}", "{@spell Hallucinatory Terrain|xphb}"],
+          ["9", "{@spell Greater Restoration|xphb}", "{@spell Hold Monster|xphb}", "{@spell Mislead|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Moon Fire", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Lunar", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["You learn the {@spell Starry Wisp|xphb} cantrip, it is a Sorcerer spell for you, but it doesn't count against the number of cantrips you know. When you cast this spell, you can cast it again on a creature within 10 feet of the first target as part of the same action."]
+    },
+    {
+      "name": "Lunar Boons", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Lunar", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "Each Lunar Embodiment phase is associated with certain schools of magic, as shown here.",
+        {"type": "list", "items": [
+          "{@b Full Moon.} Abjuration and Divination spells.",
+          "{@b New Moon.} Enchantment and Necromancy spells.",
+          "{@b Crescent Moon.} Illusion and Transmutation spells."
+        ]},
+        "When you use Metamagic on a spell from a school of magic associated with your current Lunar Embodiment phase, you can reduce the Sorcery Points spent by 1. You can use this feature a number of times equal to your Charisma modifier (minimum of once) and regain all expended uses when you finish a Long Rest."
+      ]
+    },
+    {
+      "name": "Waxing and Waning", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Lunar", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["You gain greater control over the phases of your lunar magic. As a Bonus Action, you can change your current Lunar Embodiment phase for a different one. You can use this feature a number of times equal to your Charisma modifier (minimum of once) and regain all expended uses when you finish a Long Rest."]
+    },
+    {
+      "name": "Lunar Empowerment", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Lunar", "subclassSource": "AliFosche", "level": 14,
+      "entries": [
+        "You gain a benefit associated with the Lunar Embodiment phase you're currently in.",
+        {"type": "list", "items": [
+          "{@b Full Moon.} You can use a Bonus Action to shed bright light in a 10-foot radius and dim light for an additional 10 feet or to douse the light. In addition, you and creatures of your choice have advantage on Intelligence ({@skill Investigation|xphb}) and Wisdom ({@skill Perception|xphb}) checks while within the bright light you shed.",
+          "{@b New Moon.} You have advantage on Dexterity ({@skill Stealth|xphb}) checks. In addition, while you are entirely in darkness, attack rolls have disadvantage against you.",
+          "{@b Crescent Moon.} You have resistance to Necrotic and Radiant damage."
+        ]}
+      ]
+    },
+    {
+      "name": "Lunar Phenomenon", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Lunar", "subclassSource": "AliFosche", "level": 18,
+      "entries": [
+        "As a Bonus Action or as part of the Bonus Action you take to change your lunar phase, you can channel the power of the lunar phase you are entering.",
+        {"type": "list", "items": [
+          "{@b Full Moon.} You radiate moonlight for a moment. Each creature of your choice within 30 feet of you must succeed on a Constitution saving throw against your spell save DC or be {@condition blinded|xphb} until the end of its next turn. In addition, each creature of your choice in that area regains {@dice 3d8} plus your Charisma modifier hit points.",
+          "{@b New Moon.} You momentarily emanate gloom. Each creature of your choice within 30 feet of you must succeed on a Dexterity saving throw against your spell save DC or take {@damage 4d10} Necrotic damage and have its speed reduced to 0 until the end of its next turn. In addition, you become {@condition invisible|xphb} until the start of your next turn.",
+          "{@b Crescent Moon.} You and each creature of your choice within 30 feet of you, teleport in an unoccupied space within 60 feet. In addition, you gain resistance to all damage until the start of your next turn."
+        ]},
+        "Once you use one of these Bonus Actions, you can't use it again until you finish a Long rest, unless you spend 5 Sorcery Points (no action required) to restore the use of it."
+      ]
+    },
+    {
+      "name": "Storm Magic", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Sorcerer level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Sorcerer Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Feather Fall|xphb}, {@spell Fog Cloud|xphb}, {@spell Gust of Wind|xphb}, {@spell Rime's Binding Ice|ftd}"],
+          ["5", "{@spell Lightning Bolt|xphb}, {@spell Sleet Storm|xphb}"],
+          ["7", "{@spell Control Water|xphb}, {@spell Otiluke's Resilient Sphere|xphb}"],
+          ["9", "{@spell Cone of Cold|xphb}, {@spell Conjure Elemental|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Wind Speaker", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "You know {@language Primordial|xphb} or another language of your choice. Also, as a Bonus Action you cause one of the following effects until the end of your next turn.",
+        {"type": "list", "items": [
+          "You cause rain to start or stop falling within a 100-foot emanation.",
+          "You make wind blow in a chosen direction within a 100-foot emanation."
+        ]}
+      ]
+    },
+    {
+      "name": "Tempestuous Magic", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Immediately before or after you cast a Sorcerer spell of level 1+, you can fly up to 10 feet without provoking opportunity attacks and force a creature within 30 feet of you to make a Dexterity saving throw against your spell save DC or take {@damage 1d6} Lightning damage. At Sorcerer level 6 this damage becomes {@damage 2d6}, {@damage 3d6} level 14, and {@damage 4d6} at level 18."]
+    },
+    {
+      "name": "Heart of the Storm", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["You gain resistance to Lightning and Thunder damage. In addition, when you use your Tempestuous Magic, you can target up to two creatures within 30 feet of you instead of one."]
+    },
+    {
+      "name": "Wind Soul", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["You gain 60 feet of Fly speed. As a Magic Action, you can reduce your Fly speed to 30 feet and choose a number of creatures within 60 feet of you equal to your Charisma modifier. The chosen creatures gain 30 feet of Fly speed for 8 hours."]
+    },
+    {
+      "name": "Storm's Fury", "source": "AliFosche", "className": "Sorcerer", "classSource": "XPHB", "subclassShortName": "Storm", "subclassSource": "AliFosche", "level": 18,
+      "entries": [
+        "You embody the full might of a storm, you gain the following benefits.",
+        {"type": "list", "items": [
+          "You have immunity to Lightning and Thunder damage.",
+          "If you drop to 0 Hit Points and don't die outright, you regain a number of hit points equal to your Sorcerer level. In addition, each creature of your choice within 30-foot emanation must make a Strength saving throw against your spell save DC. On a failed save, a creature takes {@damage 4d6} Thunder damage and is pushed 15 feet from you. On a success, it only takes half that damage. Once you use this feature, you cannot do so again until you finish a Long rest, unless you spend 5 Sorcery Points (no action required) to restore the use of it."
+        ]}
+      ]
+    },
+    {
+      "name": "Hexblade Spells", "source": "AliFosche", "className": "Warlock", "classSource": "XPHB", "subclassShortName": "Hexblade", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "When you reach a Warlock level specified in the following table, you thereafter always have the listed spells prepared.",
+        {"type": "table", "colLabels": ["Warlock Level", "Spells"], "colStyles": ["col-3 text-center", "col-9"], "rows": [
+          ["3", "{@spell Arcane Vigor|xphb}, {@spell Hex|xphb}, {@spell Spiritual Weapon|xphb}, {@spell Wrathful Smite|xphb}"],
+          ["5", "{@spell Bestow Curse|xphb}, {@spell Conjure Barrage (TAF)|AliFosche}"],
+          ["7", "{@spell Freedom of Movement|xphb}, {@spell Staggering Smite|xphb}"],
+          ["9", "{@spell Animate Objects|xphb}, {@spell Steel Wind Strike|xphb}"]
+        ]}
+      ]
+    },
+    {
+      "name": "Hexblade's Curse", "source": "AliFosche", "className": "Warlock", "classSource": "XPHB", "subclassShortName": "Hexblade", "subclassSource": "AliFosche", "level": 3,
+      "entries": [
+        "Your patron grants you the power to curse your foes. When you deal damage to a creature within 30 feet, you can bestow a curse upon it for 1 minute. The curse ends early if you use this feature again or die. For the duration, you gain the following benefits.",
+        {"type": "list", "items": [
+          "{@b Hungering Hex.} When the target cursed by your Hexblade's Curse drops to 0 Hit Points, you regain Hit Points equal to {@dice 1d8} plus your Charisma modifier.",
+          "{@b Accursed Shield.} While you aren't wearing medium or heavy armor nor wielding a Shield, you gain a bonus to your AC equal to your Charisma modifier (minimum of +1) while you are within 10 feet of the target of your Hexblade's Curse."
+        ]},
+        "You can use this feature a number of times equal to your Charisma modifier (minimum of once) and regain all expended uses when you finish a Long Rest."
+      ]
+    },
+    {
+      "name": "Unyielding Will", "source": "AliFosche", "className": "Warlock", "classSource": "XPHB", "subclassShortName": "Hexblade", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["When you fail a saving throw to maintain Concentration, you can choose to succeed instead. Once you use this feature, you can't do so again until you finish a Short or Long Rest. In addition, when you succeed on a saving throw to maintain Concentration, each creature of your choice in a 10-foot Emanation takes {@damage 2d8} Force damage. Once you use this benefit, you can't do so again until the start of your next turn."]
+    },
+    {
+      "name": "Malign Brutality", "source": "AliFosche", "className": "Warlock", "classSource": "XPHB", "subclassShortName": "Hexblade", "subclassSource": "AliFosche", "level": 6,
+      "entries": [
+        "Your patron's might furthers your bloodthirst, granting you the following benefits.",
+        {"type": "list", "items": [
+          "{@b Hindering Curse.} When you hit the target of your Hexblade's Curse, it has Disadvantage on the next saving throw it makes before the start of your next turn.",
+          "{@b Inescapable Hex.} When the target of your Hexblade's Curse ends its turn 30 feet or further from you, you can take a Reaction to magically teleport to an unoccupied space you can see within 5 feet of it, provided the target is within 60 feet of you."
+        ]}
+      ]
+    },
+    {
+      "name": "Armor of Hexes", "source": "AliFosche", "className": "Warlock", "classSource": "XPHB", "subclassShortName": "Hexblade", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["Once every turn, when the target of your Hexblade's Curse hits you with an attack, you can roll {@dice 1d8} and subtract the number rolled from the roll, potentially causing it to miss."]
+    },
+    {
+      "name": "Masterful Hex", "source": "AliFosche", "className": "Warlock", "classSource": "XPHB", "subclassShortName": "Hexblade", "subclassSource": "AliFosche", "level": 14,
+      "entries": [
+        "The power of your Hexblade's Curse increases, granting the following benefits.",
+        {"type": "list", "items": [
+          "{@b Accursed Critical.} Any attack roll you make against the target cursed by your Hexblade's Curse scores a Critical Hit on a roll a 19 or 20 on the d20.",
+          "{@b Explosive Hex.} When you hit the target of your Hexblade's Curse, you can cause the curse to explode with magical energy. Each creature of your choice in a 30-foot Emanation takes {@damage 3d8} Force damage and their speed is reduced by 15 feet until the start of your next turn. Once you use this benefit, you can't use it again until you finish a Long Rest unless you expend a Pact Magic slot to restore your use of it."
+        ]}
+      ]
+    },
+    {
+      "name": "Arcane Deflection", "source": "AliFosche", "className": "Wizard", "classSource": "XPHB", "subclassShortName": "War Mage", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["When you are hit by an attack or fail a saving throw, you can take a Reaction to gain a bonus to your AC against that attack or a bonus to that saving throw, the bonus equals your Intelligence modifier (minimum of +1)."]
+    },
+    {
+      "name": "Tactical Wit", "source": "AliFosche", "className": "Wizard", "classSource": "XPHB", "subclassShortName": "War Mage", "subclassSource": "AliFosche", "level": 3,
+      "entries": ["Your keen ability to assess tactical situations allows you to act quickly in battle. When you roll Initiative, you can add your Intelligence modifier (minimum of +1) to the roll."]
+    },
+    {
+      "name": "Power Surge", "source": "AliFosche", "className": "Wizard", "classSource": "XPHB", "subclassShortName": "War Mage", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["You can store deflected magical energy to empower your spells. You can store a maximum number of power surges equal to your Intelligence modifier (minimum of one). Whenever you finish a Long Rest, your number of Power Surges resets to one. You gain one Power Surge whenever you use your Arcane Deflection or when you successfully {@spell Counterspell|xphb} a creature. Once per turn, when you cast a Wizard spell that deals damage, you can spend one Power Surge to deal an extra {@damage 2d6} Force damage to one target of the spell."]
+    },
+    {
+      "name": "Spell Breaker", "source": "AliFosche", "className": "Wizard", "classSource": "XPHB", "subclassShortName": "War Mage", "subclassSource": "AliFosche", "level": 6,
+      "entries": ["You always have the {@spell Counterspell|xphb} spell prepared. In addition, when you can cast Counterspell, you can spend one Power Surge to impose disadvantage on the saving throw."]
+    },
+    {
+      "name": "Durable Deflection", "source": "AliFosche", "className": "Wizard", "classSource": "XPHB", "subclassShortName": "War Mage", "subclassSource": "AliFosche", "level": 10,
+      "entries": ["The magic you channel helps ward off harm. While you maintain concentration on a spell, you have a +2 bonus to AC and all saving throws."]
+    },
+    {
+      "name": "Deflecting Shroud", "source": "AliFosche", "className": "Wizard", "classSource": "XPHB", "subclassShortName": "War Mage", "subclassSource": "AliFosche", "level": 14,
+      "entries": ["Your deflection becomes infused with deadly magic. When you use Arcane Deflection, choose up to three creatures that you can see within 60 feet of you, those creatures take {@damage 2d6} Force damage."]
+    }
   ] }
